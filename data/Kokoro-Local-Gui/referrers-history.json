@@ -3857,6 +3857,38 @@
         "referrer": "search.brave.com",
         "uniques": 1
       }
+    ],
+    "2026-11-29": [
+      {
+        "count": 62,
+        "referrer": "Google",
+        "uniques": 51
+      },
+      {
+        "count": 6,
+        "referrer": "github.com",
+        "uniques": 5
+      },
+      {
+        "count": 3,
+        "referrer": "Bing",
+        "uniques": 3
+      },
+      {
+        "count": 3,
+        "referrer": "chatgpt.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "ntp.msn.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "search.brave.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Kokoro-Local-Gui"

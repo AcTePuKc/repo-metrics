@@ -1,17 +1,17 @@
 {
-  "clones": 1570,
-  "days_tracked": 102,
+  "clones": 1573,
+  "days_tracked": 103,
   "last_30_days": {
-    "clones": 308,
-    "unique_cloners_daily_sum": 94,
-    "unique_visitors_daily_sum": 47,
-    "views": 48
+    "clones": 311,
+    "unique_cloners_daily_sum": 97,
+    "unique_visitors_daily_sum": 46,
+    "views": 47
   },
   "last_7_days": {
-    "clones": 16,
-    "unique_cloners_daily_sum": 16,
-    "unique_visitors_daily_sum": 20,
-    "views": 20
+    "clones": 15,
+    "unique_cloners_daily_sum": 15,
+    "unique_visitors_daily_sum": 1,
+    "views": 1
   },
   "repository": "AcTePuKc/Mods-of-Mistria-Installer",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-08-18",
-  "unique_cloners_daily_sum": 428,
+  "unique_cloners_daily_sum": 431,
   "unique_visitors_daily_sum": 142,
-  "updated_at": "2026-11-28T13:12:18Z",
+  "updated_at": "2026-11-29T13:30:17Z",
   "views": 370
 }

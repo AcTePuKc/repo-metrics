@@ -1049,6 +1049,18 @@
         "referrer": "DuckDuckGo",
         "uniques": 1
       }
+    ],
+    "2026-11-29": [
+      {
+        "count": 5,
+        "referrer": "Google",
+        "uniques": 4
+      },
+      {
+        "count": 2,
+        "referrer": "DuckDuckGo",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/MrPrepper-Mods"

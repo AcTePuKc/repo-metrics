@@ -1,17 +1,17 @@
 {
-  "clones": 85,
-  "days_tracked": 102,
+  "clones": 88,
+  "days_tracked": 103,
   "last_30_days": {
-    "clones": 45,
-    "unique_cloners_daily_sum": 43,
-    "unique_visitors_daily_sum": 11,
-    "views": 33
+    "clones": 48,
+    "unique_cloners_daily_sum": 46,
+    "unique_visitors_daily_sum": 10,
+    "views": 30
   },
   "last_7_days": {
-    "clones": 19,
-    "unique_cloners_daily_sum": 19,
-    "unique_visitors_daily_sum": 6,
-    "views": 25
+    "clones": 18,
+    "unique_cloners_daily_sum": 18,
+    "unique_visitors_daily_sum": 7,
+    "views": 26
   },
   "repository": "AcTePuKc/bg_g2p_builder",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-08-18",
-  "unique_cloners_daily_sum": 82,
-  "unique_visitors_daily_sum": 43,
-  "updated_at": "2026-11-28T13:12:18Z",
-  "views": 74
+  "unique_cloners_daily_sum": 85,
+  "unique_visitors_daily_sum": 44,
+  "updated_at": "2026-11-29T13:30:17Z",
+  "views": 75
 }

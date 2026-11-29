@@ -1967,6 +1967,23 @@
         "referrer": "actepukc.github.io",
         "uniques": 1
       }
+    ],
+    "2026-11-29": [
+      {
+        "count": 16,
+        "referrer": "Google",
+        "uniques": 14
+      },
+      {
+        "count": 2,
+        "referrer": "Bing",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "referrer": "actepukc.github.io",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Universal-TTS-Guide"
