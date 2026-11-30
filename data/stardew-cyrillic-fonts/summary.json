@@ -1,6 +1,6 @@
 {
   "clones": 48,
-  "days_tracked": 103,
+  "days_tracked": 104,
   "last_30_days": {
     "clones": 14,
     "unique_cloners_daily_sum": 12,
@@ -10,8 +10,8 @@
   "last_7_days": {
     "clones": 7,
     "unique_cloners_daily_sum": 6,
-    "unique_visitors_daily_sum": 2,
-    "views": 2
+    "unique_visitors_daily_sum": 1,
+    "views": 1
   },
   "repository": "AcTePuKc/stardew-cyrillic-fonts",
   "repository_snapshot": {
@@ -23,6 +23,6 @@
   "tracking_since": "2026-08-18",
   "unique_cloners_daily_sum": 46,
   "unique_visitors_daily_sum": 22,
-  "updated_at": "2026-11-29T13:30:17Z",
+  "updated_at": "2026-11-30T15:40:15Z",
   "views": 32
 }

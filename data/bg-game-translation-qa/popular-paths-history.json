@@ -704,6 +704,20 @@
         "title": "Overview",
         "uniques": 2
       }
+    ],
+    "2026-11-30": [
+      {
+        "count": 5,
+        "path": "/AcTePuKc/bg-game-translation-qa",
+        "title": "Overview",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-game-translation-qa/pulls",
+        "title": "/pulls",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/bg-game-translation-qa"
