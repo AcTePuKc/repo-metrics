@@ -3919,6 +3919,32 @@
         "title": "Overview",
         "uniques": 3
       }
+    ],
+    "2026-12-01": [
+      {
+        "count": 5,
+        "path": "/AcTePuKc/MrPrepper-Mods",
+        "title": "Overview",
+        "uniques": 4
+      },
+      {
+        "count": 5,
+        "path": "/AcTePuKc/MrPrepper-Mods/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "uniques": 4
+      },
+      {
+        "count": 4,
+        "path": "/AcTePuKc/MrPrepper-Mods/releases",
+        "title": "/releases",
+        "uniques": 4
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/MrPrepper-Mods/tree/main/useful-mods",
+        "title": "/tree/main/useful-mods",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/MrPrepper-Mods"

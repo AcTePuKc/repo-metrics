@@ -1,17 +1,17 @@
 {
   "clones": 82,
-  "days_tracked": 104,
+  "days_tracked": 105,
   "last_30_days": {
-    "clones": 62,
-    "unique_cloners_daily_sum": 42,
+    "clones": 61,
+    "unique_cloners_daily_sum": 41,
     "unique_visitors_daily_sum": 8,
     "views": 36
   },
   "last_7_days": {
-    "clones": 25,
-    "unique_cloners_daily_sum": 17,
-    "unique_visitors_daily_sum": 4,
-    "views": 27
+    "clones": 6,
+    "unique_cloners_daily_sum": 5,
+    "unique_visitors_daily_sum": 2,
+    "views": 2
   },
   "repository": "AcTePuKc/HatMP",
   "repository_snapshot": {
@@ -23,6 +23,6 @@
   "tracking_since": "2026-08-18",
   "unique_cloners_daily_sum": 62,
   "unique_visitors_daily_sum": 10,
-  "updated_at": "2026-11-30T15:40:15Z",
+  "updated_at": "2026-12-01T22:47:29Z",
   "views": 38
 }

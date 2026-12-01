@@ -2181,6 +2181,18 @@
         "referrer": "Bing",
         "uniques": 2
       }
+    ],
+    "2026-12-01": [
+      {
+        "count": 8,
+        "referrer": "Google",
+        "uniques": 8
+      },
+      {
+        "count": 2,
+        "referrer": "Bing",
+        "uniques": 2
+      }
     ]
   },
   "repository": "AcTePuKc/uelockit"
