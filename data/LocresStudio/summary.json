@@ -1,17 +1,17 @@
 {
-  "clones": 135,
-  "days_tracked": 106,
+  "clones": 305,
+  "days_tracked": 107,
   "last_30_days": {
-    "clones": 44,
-    "unique_cloners_daily_sum": 36,
-    "unique_visitors_daily_sum": 235,
-    "views": 448
+    "clones": 214,
+    "unique_cloners_daily_sum": 49,
+    "unique_visitors_daily_sum": 228,
+    "views": 429
   },
   "last_7_days": {
-    "clones": 14,
-    "unique_cloners_daily_sum": 11,
-    "unique_visitors_daily_sum": 51,
-    "views": 108
+    "clones": 181,
+    "unique_cloners_daily_sum": 22,
+    "unique_visitors_daily_sum": 50,
+    "views": 106
   },
   "repository": "AcTePuKc/LocresStudio",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-08-17",
-  "unique_cloners_daily_sum": 109,
-  "unique_visitors_daily_sum": 1043,
-  "updated_at": "2026-12-01T22:47:29Z",
-  "views": 2147
+  "unique_cloners_daily_sum": 122,
+  "unique_visitors_daily_sum": 1048,
+  "updated_at": "2026-12-03T03:57:10Z",
+  "views": 2153
 }

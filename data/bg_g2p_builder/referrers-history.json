@@ -997,6 +997,13 @@
         "referrer": "Google",
         "uniques": 4
       }
+    ],
+    "2026-12-03": [
+      {
+        "count": 4,
+        "referrer": "Google",
+        "uniques": 4
+      }
     ]
   },
   "repository": "AcTePuKc/bg_g2p_builder"
