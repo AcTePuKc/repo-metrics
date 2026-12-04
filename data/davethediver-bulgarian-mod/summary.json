@@ -1,17 +1,17 @@
 {
   "clones": 45,
-  "days_tracked": 107,
+  "days_tracked": 108,
   "last_30_days": {
-    "clones": 10,
-    "unique_cloners_daily_sum": 10,
+    "clones": 9,
+    "unique_cloners_daily_sum": 9,
     "unique_visitors_daily_sum": 8,
-    "views": 21
+    "views": 22
   },
   "last_7_days": {
-    "clones": 2,
-    "unique_cloners_daily_sum": 2,
-    "unique_visitors_daily_sum": 2,
-    "views": 3
+    "clones": 1,
+    "unique_cloners_daily_sum": 1,
+    "unique_visitors_daily_sum": 3,
+    "views": 5
   },
   "repository": "AcTePuKc/davethediver-bulgarian-mod",
   "repository_snapshot": {
@@ -22,7 +22,7 @@
   },
   "tracking_since": "2026-08-17",
   "unique_cloners_daily_sum": 45,
-  "unique_visitors_daily_sum": 38,
-  "updated_at": "2026-12-03T03:57:10Z",
-  "views": 92
+  "unique_visitors_daily_sum": 39,
+  "updated_at": "2026-12-04T05:19:12Z",
+  "views": 94
 }

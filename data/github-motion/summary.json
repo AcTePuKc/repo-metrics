@@ -1,9 +1,9 @@
 {
   "clones": 41,
-  "days_tracked": 106,
+  "days_tracked": 107,
   "last_30_days": {
-    "clones": 9,
-    "unique_cloners_daily_sum": 8,
+    "clones": 8,
+    "unique_cloners_daily_sum": 7,
     "unique_visitors_daily_sum": 8,
     "views": 12
   },
@@ -23,6 +23,6 @@
   "tracking_since": "2026-08-18",
   "unique_cloners_daily_sum": 40,
   "unique_visitors_daily_sum": 30,
-  "updated_at": "2026-12-03T03:57:10Z",
+  "updated_at": "2026-12-04T05:19:12Z",
   "views": 47
 }
