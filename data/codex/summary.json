@@ -1,15 +1,15 @@
 {
-  "clones": 349,
-  "days_tracked": 108,
+  "clones": 353,
+  "days_tracked": 110,
   "last_30_days": {
-    "clones": 61,
-    "unique_cloners_daily_sum": 12,
+    "clones": 64,
+    "unique_cloners_daily_sum": 13,
     "unique_visitors_daily_sum": 3,
     "views": 3
   },
   "last_7_days": {
-    "clones": 10,
-    "unique_cloners_daily_sum": 3,
+    "clones": 12,
+    "unique_cloners_daily_sum": 4,
     "unique_visitors_daily_sum": 0,
     "views": 0
   },
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-08-17",
-  "unique_cloners_daily_sum": 54,
+  "unique_cloners_daily_sum": 56,
   "unique_visitors_daily_sum": 18,
-  "updated_at": "2026-12-04T05:19:12Z",
+  "updated_at": "2026-12-05T13:28:14Z",
   "views": 20
 }

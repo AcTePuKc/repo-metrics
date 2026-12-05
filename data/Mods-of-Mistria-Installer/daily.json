@@ -641,6 +641,18 @@
       "unique_cloners": 5,
       "unique_visitors": 0,
       "views": 0
+    },
+    "2026-12-03": {
+      "clones": 2,
+      "unique_cloners": 2,
+      "unique_visitors": 0,
+      "views": 0
+    },
+    "2026-12-04": {
+      "clones": 5,
+      "unique_cloners": 4,
+      "unique_visitors": 1,
+      "views": 1
     }
   },
   "repository": "AcTePuKc/Mods-of-Mistria-Installer"

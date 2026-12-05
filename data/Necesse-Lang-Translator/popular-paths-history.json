@@ -1528,6 +1528,38 @@
         "title": "/pull/66",
         "uniques": 1
       }
+    ],
+    "2026-12-05": [
+      {
+        "count": 5,
+        "path": "/AcTePuKc/Necesse-Lang-Translator",
+        "title": "Overview",
+        "uniques": 3
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Necesse-Lang-Translator/actions/workflows/apply-settings-tabs-polish.yml",
+        "title": "/actions/workflows/apply-settings-tabs-polish.yml",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Necesse-Lang-Translator/blob/main/docs/glossaries.md",
+        "title": "/blob/main/docs/glossaries.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Necesse-Lang-Translator/issues",
+        "title": "/issues",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Necesse-Lang-Translator/pull/66",
+        "title": "/pull/66",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Necesse-Lang-Translator"

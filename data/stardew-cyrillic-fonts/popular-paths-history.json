@@ -2268,6 +2268,26 @@
         "title": "/tree/main/russian-bg-bold-work",
         "uniques": 1
       }
+    ],
+    "2026-12-05": [
+      {
+        "count": 1,
+        "path": "/AcTePuKc/stardew-cyrillic-fonts",
+        "title": "Overview",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/stardew-cyrillic-fonts/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/stardew-cyrillic-fonts/tree/main/russian-bg-bold-work",
+        "title": "/tree/main/russian-bg-bold-work",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/stardew-cyrillic-fonts"

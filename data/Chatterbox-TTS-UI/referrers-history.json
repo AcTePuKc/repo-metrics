@@ -3197,6 +3197,28 @@
         "referrer": "Bing",
         "uniques": 1
       }
+    ],
+    "2026-12-05": [
+      {
+        "count": 16,
+        "referrer": "Google",
+        "uniques": 12
+      },
+      {
+        "count": 2,
+        "referrer": "DuckDuckGo",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "referrer": "github.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "chatgpt.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Chatterbox-TTS-UI"
