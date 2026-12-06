@@ -1,17 +1,17 @@
 {
-  "clones": 151,
-  "days_tracked": 70,
+  "clones": 153,
+  "days_tracked": 71,
   "last_30_days": {
-    "clones": 6,
-    "unique_cloners_daily_sum": 5,
+    "clones": 8,
+    "unique_cloners_daily_sum": 7,
     "unique_visitors_daily_sum": 3,
     "views": 3
   },
   "last_7_days": {
-    "clones": 1,
-    "unique_cloners_daily_sum": 1,
-    "unique_visitors_daily_sum": 2,
-    "views": 2
+    "clones": 3,
+    "unique_cloners_daily_sum": 3,
+    "unique_visitors_daily_sum": 1,
+    "views": 1
   },
   "repository": "AcTePuKc/Nightwater-Bulgarian-Localization",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-09-26",
-  "unique_cloners_daily_sum": 99,
+  "unique_cloners_daily_sum": 101,
   "unique_visitors_daily_sum": 4,
-  "updated_at": "2026-12-05T13:28:14Z",
+  "updated_at": "2026-12-06T13:39:03Z",
   "views": 4
 }

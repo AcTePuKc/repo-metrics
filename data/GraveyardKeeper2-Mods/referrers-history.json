@@ -768,6 +768,13 @@
         "referrer": "Google",
         "uniques": 32
       }
+    ],
+    "2026-12-06": [
+      {
+        "count": 34,
+        "referrer": "Google",
+        "uniques": 32
+      }
     ]
   },
   "repository": "AcTePuKc/GraveyardKeeper2-Mods"

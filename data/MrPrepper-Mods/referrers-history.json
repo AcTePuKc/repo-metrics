@@ -1141,6 +1141,18 @@
         "referrer": "Bing",
         "uniques": 1
       }
+    ],
+    "2026-12-06": [
+      {
+        "count": 5,
+        "referrer": "Google",
+        "uniques": 3
+      },
+      {
+        "count": 1,
+        "referrer": "Bing",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/MrPrepper-Mods"
