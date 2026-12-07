@@ -4201,6 +4201,43 @@
         "referrer": "github.com",
         "uniques": 1
       }
+    ],
+    "2026-12-07": [
+      {
+        "count": 43,
+        "referrer": "Google",
+        "uniques": 34
+      },
+      {
+        "count": 5,
+        "referrer": "nexusmods.com",
+        "uniques": 4
+      },
+      {
+        "count": 4,
+        "referrer": "Bing",
+        "uniques": 3
+      },
+      {
+        "count": 2,
+        "referrer": "chatgpt.com",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "referrer": "yandex.ru",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "referrer": "Baidu",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/LocresStudio"

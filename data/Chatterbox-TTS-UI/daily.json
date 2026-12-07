@@ -659,6 +659,18 @@
       "unique_cloners": 5,
       "unique_visitors": 7,
       "views": 14
+    },
+    "2026-12-05": {
+      "clones": 6,
+      "unique_cloners": 5,
+      "unique_visitors": 9,
+      "views": 23
+    },
+    "2026-12-06": {
+      "clones": 8,
+      "unique_cloners": 8,
+      "unique_visitors": 9,
+      "views": 13
     }
   },
   "repository": "AcTePuKc/Chatterbox-TTS-UI"
