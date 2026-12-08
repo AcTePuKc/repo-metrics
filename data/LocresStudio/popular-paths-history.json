@@ -5983,6 +5983,68 @@
         "title": "/blob/main/CHANGELOG.md",
         "uniques": 1
       }
+    ],
+    "2026-12-08": [
+      {
+        "count": 69,
+        "path": "/AcTePuKc/LocresStudio",
+        "title": "Overview",
+        "uniques": 50
+      },
+      {
+        "count": 48,
+        "path": "/AcTePuKc/LocresStudio/releases/tag/v1.1.0",
+        "title": "/releases/tag/v1.1.0",
+        "uniques": 22
+      },
+      {
+        "count": 37,
+        "path": "/AcTePuKc/LocresStudio/releases",
+        "title": "/releases",
+        "uniques": 36
+      },
+      {
+        "count": 7,
+        "path": "/AcTePuKc/LocresStudio/tree/main",
+        "title": "/tree/main",
+        "uniques": 3
+      },
+      {
+        "count": 6,
+        "path": "/AcTePuKc/LocresStudio/tree/main/src/UnrealLocresEditor",
+        "title": "/tree/main/src/UnrealLocresEditor",
+        "uniques": 2
+      },
+      {
+        "count": 3,
+        "path": "/AcTePuKc/LocresStudio/tree/main/wiki/assets/img",
+        "title": "/tree/main/wiki/assets/img",
+        "uniques": 3
+      },
+      {
+        "count": 3,
+        "path": "/AcTePuKc/LocresStudio/tree/main/src",
+        "title": "/tree/main/src",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/LocresStudio/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/LocresStudio/tree/main/src/UnrealLocresEditor/Models",
+        "title": "/tree/main/src/UnrealLocresEditor/Models",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/LocresStudio/blob/main/CHANGELOG.md",
+        "title": "/blob/main/CHANGELOG.md",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/LocresStudio"

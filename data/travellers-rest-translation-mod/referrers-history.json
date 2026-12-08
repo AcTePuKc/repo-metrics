@@ -662,6 +662,13 @@
         "referrer": "Google",
         "uniques": 3
       }
+    ],
+    "2026-12-08": [
+      {
+        "count": 7,
+        "referrer": "Google",
+        "uniques": 3
+      }
     ]
   },
   "repository": "AcTePuKc/travellers-rest-translation-mod"
