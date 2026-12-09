@@ -1,17 +1,17 @@
 {
-  "clones": 428,
-  "days_tracked": 113,
+  "clones": 433,
+  "days_tracked": 114,
   "last_30_days": {
     "clones": 110,
-    "unique_cloners_daily_sum": 100,
-    "unique_visitors_daily_sum": 335,
-    "views": 535
+    "unique_cloners_daily_sum": 99,
+    "unique_visitors_daily_sum": 332,
+    "views": 534
   },
   "last_7_days": {
-    "clones": 41,
-    "unique_cloners_daily_sum": 36,
-    "unique_visitors_daily_sum": 59,
-    "views": 97
+    "clones": 44,
+    "unique_cloners_daily_sum": 37,
+    "unique_visitors_daily_sum": 58,
+    "views": 92
   },
   "repository": "AcTePuKc/Chatterbox-TTS-UI",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 1
   },
   "tracking_since": "2026-08-17",
-  "unique_cloners_daily_sum": 371,
-  "unique_visitors_daily_sum": 1396,
-  "updated_at": "2026-12-08T15:39:05Z",
-  "views": 2422
+  "unique_cloners_daily_sum": 374,
+  "unique_visitors_daily_sum": 1403,
+  "updated_at": "2026-12-09T17:59:39Z",
+  "views": 2431
 }

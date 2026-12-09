@@ -4280,6 +4280,43 @@
         "referrer": "search.brave.com",
         "uniques": 1
       }
+    ],
+    "2026-12-09": [
+      {
+        "count": 49,
+        "referrer": "Google",
+        "uniques": 39
+      },
+      {
+        "count": 6,
+        "referrer": "nexusmods.com",
+        "uniques": 5
+      },
+      {
+        "count": 4,
+        "referrer": "yandex.ru",
+        "uniques": 4
+      },
+      {
+        "count": 4,
+        "referrer": "Bing",
+        "uniques": 3
+      },
+      {
+        "count": 2,
+        "referrer": "chatgpt.com",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "search.brave.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/LocresStudio"
