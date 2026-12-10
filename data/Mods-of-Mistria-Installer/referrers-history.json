@@ -1038,6 +1038,18 @@
         "referrer": "github.com",
         "uniques": 1
       }
+    ],
+    "2026-12-10": [
+      {
+        "count": 1,
+        "referrer": "Google",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Mods-of-Mistria-Installer"

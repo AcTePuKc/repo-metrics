@@ -1,6 +1,6 @@
 {
   "last_30_days": {
-    "clones": 2215,
+    "clones": 2214,
     "views": 2122
   },
   "last_7_days": {
@@ -563,8 +563,8 @@
     "AcTePuKc/SDV-Mods": {
       "clones": 22,
       "last_30_days": {
-        "clones": 1,
-        "unique_cloners_daily_sum": 1,
+        "clones": 0,
+        "unique_cloners_daily_sum": 0,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1558,5 +1558,5 @@
     "views": 10116,
     "watchers": 17
   },
-  "updated_at": "2026-12-09T17:59:39Z"
+  "updated_at": "2026-12-10T19:50:06Z"
 }

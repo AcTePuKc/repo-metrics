@@ -707,6 +707,13 @@
         "referrer": "Google",
         "uniques": 3
       }
+    ],
+    "2026-12-10": [
+      {
+        "count": 3,
+        "referrer": "Google",
+        "uniques": 3
+      }
     ]
   },
   "repository": "AcTePuKc/bg-game-translation-qa"

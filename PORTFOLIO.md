@@ -1,6 +1,6 @@
 # Portfolio dashboard
 
-Automatically generated from the repository snapshots in [`data/all-repositories.json`](data/all-repositories.json). Updated: `2026-12-09T17:59:39Z`.
+Automatically generated from the repository snapshots in [`data/all-repositories.json`](data/all-repositories.json). Updated: `2026-12-10T19:50:06Z`.
 
 ## At a glance
 
@@ -11,7 +11,7 @@ Automatically generated from the repository snapshots in [`data/all-repositories
 | Window | Clones | Views |
 | --- | ---: | ---: |
 | Last 7 days | 568 | 415 |
-| Last 30 days | 2215 | 2122 |
+| Last 30 days | 2214 | 2122 |
 
 ## Most active repositories
 
@@ -32,7 +32,7 @@ Ranked by combined views and clones in the last 30 days.
 
 ## Latest traffic sources
 
-The table combines the latest available GitHub popular-referrers snapshots for each repository. These are current snapshots, not lifetime totals. Snapshot date: `2026-12-09`.
+The table combines the latest available GitHub popular-referrers snapshots for each repository. These are current snapshots, not lifetime totals. Snapshot date: `2026-12-10`.
 
 | Referrer | Snapshot views |
 | --- | ---: |
