@@ -2364,6 +2364,33 @@
         "referrer": "forum.zoneofgames.ru",
         "uniques": 1
       }
+    ],
+    "2026-12-11": [
+      {
+        "count": 9,
+        "referrer": "Google",
+        "uniques": 9
+      },
+      {
+        "count": 4,
+        "referrer": "chatgpt.com",
+        "uniques": 3
+      },
+      {
+        "count": 2,
+        "referrer": "github.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "Bing",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "forum.zoneofgames.ru",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/uelockit"
