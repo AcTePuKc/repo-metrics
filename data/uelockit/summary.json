@@ -1,17 +1,17 @@
 {
   "clones": 128,
-  "days_tracked": 114,
+  "days_tracked": 116,
   "last_30_days": {
-    "clones": 63,
-    "unique_cloners_daily_sum": 57,
-    "unique_visitors_daily_sum": 63,
-    "views": 115
+    "clones": 62,
+    "unique_cloners_daily_sum": 56,
+    "unique_visitors_daily_sum": 68,
+    "views": 108
   },
   "last_7_days": {
     "clones": 10,
     "unique_cloners_daily_sum": 10,
-    "unique_visitors_daily_sum": 17,
-    "views": 22
+    "unique_visitors_daily_sum": 21,
+    "views": 26
   },
   "repository": "AcTePuKc/uelockit",
   "repository_snapshot": {
@@ -22,7 +22,7 @@
   },
   "tracking_since": "2026-08-18",
   "unique_cloners_daily_sum": 118,
-  "unique_visitors_daily_sum": 243,
-  "updated_at": "2026-12-11T21:00:17Z",
-  "views": 527
+  "unique_visitors_daily_sum": 249,
+  "updated_at": "2026-12-12T19:46:39Z",
+  "views": 534
 }

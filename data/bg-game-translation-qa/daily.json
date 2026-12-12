@@ -689,6 +689,18 @@
       "unique_cloners": 2,
       "unique_visitors": 2,
       "views": 5
+    },
+    "2026-12-10": {
+      "clones": 0,
+      "unique_cloners": 0,
+      "unique_visitors": 2,
+      "views": 2
+    },
+    "2026-12-11": {
+      "clones": 6,
+      "unique_cloners": 2,
+      "unique_visitors": 2,
+      "views": 2
     }
   },
   "repository": "AcTePuKc/bg-game-translation-qa"

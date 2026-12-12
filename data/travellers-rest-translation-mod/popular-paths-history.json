@@ -2724,6 +2724,20 @@
         "title": "Overview",
         "uniques": 2
       }
+    ],
+    "2026-12-12": [
+      {
+        "count": 3,
+        "path": "/AcTePuKc/travellers-rest-translation-mod/releases",
+        "title": "/releases",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/travellers-rest-translation-mod",
+        "title": "Overview",
+        "uniques": 2
+      }
     ]
   },
   "repository": "AcTePuKc/travellers-rest-translation-mod"

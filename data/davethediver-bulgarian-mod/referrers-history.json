@@ -930,6 +930,13 @@
         "referrer": "Google",
         "uniques": 2
       }
+    ],
+    "2026-12-12": [
+      {
+        "count": 2,
+        "referrer": "Google",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/davethediver-bulgarian-mod"

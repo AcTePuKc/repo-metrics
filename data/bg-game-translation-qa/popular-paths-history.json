@@ -858,6 +858,20 @@
         "title": "/pulls",
         "uniques": 1
       }
+    ],
+    "2026-12-12": [
+      {
+        "count": 12,
+        "path": "/AcTePuKc/bg-game-translation-qa",
+        "title": "Overview",
+        "uniques": 8
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-game-translation-qa/pulls",
+        "title": "/pulls",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/bg-game-translation-qa"
