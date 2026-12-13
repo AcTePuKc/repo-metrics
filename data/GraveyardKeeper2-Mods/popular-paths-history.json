@@ -2751,6 +2751,20 @@
         "title": "Overview",
         "uniques": 6
       }
+    ],
+    "2026-12-13": [
+      {
+        "count": 20,
+        "path": "/AcTePuKc/GraveyardKeeper2-Mods/releases",
+        "title": "/releases",
+        "uniques": 19
+      },
+      {
+        "count": 6,
+        "path": "/AcTePuKc/GraveyardKeeper2-Mods",
+        "title": "Overview",
+        "uniques": 6
+      }
     ]
   },
   "repository": "AcTePuKc/GraveyardKeeper2-Mods"

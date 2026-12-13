@@ -6323,6 +6323,68 @@
         "title": "/blob/main/docs/glossary.md",
         "uniques": 1
       }
+    ],
+    "2026-12-13": [
+      {
+        "count": 18,
+        "path": "/AcTePuKc/Universal-TTS-Guide",
+        "title": "Overview",
+        "uniques": 17
+      },
+      {
+        "count": 5,
+        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/docs/guides/1-data-preparation.md",
+        "title": "/blob/main/docs/guides/1-data-preparation.md",
+        "uniques": 5
+      },
+      {
+        "count": 4,
+        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "uniques": 4
+      },
+      {
+        "count": 4,
+        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/guides/3_MODEL_TRAINING.md",
+        "title": "/blob/main/guides/3_MODEL_TRAINING.md",
+        "uniques": 4
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/docs/guides/2-training-setup.md",
+        "title": "/blob/main/docs/guides/2-training-setup.md",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/guides/6_TROUBLESHOOTING_AND_RESOURCES.md",
+        "title": "/blob/main/guides/6_TROUBLESHOOTING_AND_RESOURCES.md",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/Universal-TTS-Guide/tree/main",
+        "title": "/tree/main",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/docs/es/guides/4-inference.md",
+        "title": "/blob/main/docs/es/guides/4-inference.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/docs/fr/guides/1-data-preparation.md",
+        "title": "/blob/main/docs/fr/guides/1-data-preparation.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/docs/glossary.md",
+        "title": "/blob/main/docs/glossary.md",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Universal-TTS-Guide"

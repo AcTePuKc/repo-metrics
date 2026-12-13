@@ -2148,6 +2148,18 @@
         "referrer": "Bing",
         "uniques": 3
       }
+    ],
+    "2026-12-13": [
+      {
+        "count": 9,
+        "referrer": "Google",
+        "uniques": 8
+      },
+      {
+        "count": 3,
+        "referrer": "Bing",
+        "uniques": 3
+      }
     ]
   },
   "repository": "AcTePuKc/Universal-TTS-Guide"
