@@ -4975,6 +4975,68 @@
         "title": "/blob/main/skills/bg-text/references/editorial-grammar.md",
         "uniques": 1
       }
+    ],
+    "2026-12-14": [
+      {
+        "count": 21,
+        "path": "/AcTePuKc/bg-text",
+        "title": "Overview",
+        "uniques": 15
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/a7fcb8a8d7533401a820208b580bdbfd73b012bc/skills/bg-text/SKILL.md",
+        "title": "/blob/a7fcb8a8d7533401a820208b580bdbfd73b012bc/skills/bg-text/SKILL.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/.codex-plugin/plugin.json",
+        "title": "/blob/main/.codex-plugin/plugin.json",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/.gemini/skills/bg-text/SKILL.md",
+        "title": "/blob/main/.gemini/skills/bg-text/SKILL.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/SKILL.md",
+        "title": "/blob/main/skills/bg-text/SKILL.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/agents/gemini.yaml",
+        "title": "/blob/main/skills/bg-text/agents/gemini.yaml",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/agents/openai.yaml",
+        "title": "/blob/main/skills/bg-text/agents/openai.yaml",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/references/addenda.md",
+        "title": "/blob/main/skills/bg-text/references/addenda.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/references/business-writing.md",
+        "title": "/blob/main/skills/bg-text/references/business-writing.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/references/editorial-grammar.md",
+        "title": "/blob/main/skills/bg-text/references/editorial-grammar.md",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/bg-text"

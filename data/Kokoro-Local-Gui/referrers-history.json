@@ -4345,6 +4345,48 @@
         "referrer": "DuckDuckGo",
         "uniques": 1
       }
+    ],
+    "2026-12-14": [
+      {
+        "count": 80,
+        "referrer": "Google",
+        "uniques": 61
+      },
+      {
+        "count": 10,
+        "referrer": "chatgpt.com",
+        "uniques": 3
+      },
+      {
+        "count": 7,
+        "referrer": "search.brave.com",
+        "uniques": 4
+      },
+      {
+        "count": 4,
+        "referrer": "github.com",
+        "uniques": 3
+      },
+      {
+        "count": 4,
+        "referrer": "perplexity.ai",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "referrer": "Bing",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "referrer": "ecosia.org",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "DuckDuckGo",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Kokoro-Local-Gui"

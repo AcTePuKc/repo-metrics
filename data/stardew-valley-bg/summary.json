@@ -1,17 +1,17 @@
 {
   "clones": 259,
-  "days_tracked": 116,
+  "days_tracked": 118,
   "last_30_days": {
-    "clones": 19,
-    "unique_cloners_daily_sum": 17,
-    "unique_visitors_daily_sum": 4,
-    "views": 20
+    "clones": 18,
+    "unique_cloners_daily_sum": 16,
+    "unique_visitors_daily_sum": 7,
+    "views": 23
   },
   "last_7_days": {
     "clones": 6,
     "unique_cloners_daily_sum": 6,
-    "unique_visitors_daily_sum": 3,
-    "views": 16
+    "unique_visitors_daily_sum": 6,
+    "views": 19
   },
   "repository": "AcTePuKc/stardew-valley-bg",
   "repository_snapshot": {
@@ -22,7 +22,7 @@
   },
   "tracking_since": "2026-08-18",
   "unique_cloners_daily_sum": 149,
-  "unique_visitors_daily_sum": 14,
-  "updated_at": "2026-12-13T19:12:56Z",
-  "views": 31
+  "unique_visitors_daily_sum": 17,
+  "updated_at": "2026-12-14T21:05:57Z",
+  "views": 34
 }

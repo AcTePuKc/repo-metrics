@@ -990,6 +990,13 @@
         "referrer": "Google",
         "uniques": 3
       }
+    ],
+    "2026-12-14": [
+      {
+        "count": 4,
+        "referrer": "Google",
+        "uniques": 4
+      }
     ]
   },
   "repository": "AcTePuKc/the-planetcrafter-translation-mod"

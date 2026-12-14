@@ -704,6 +704,23 @@
         "referrer": "Google",
         "uniques": 2
       }
+    ],
+    "2026-12-14": [
+      {
+        "count": 2,
+        "referrer": "Google",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "DuckDuckGo",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/travellers-rest-translation-mod"

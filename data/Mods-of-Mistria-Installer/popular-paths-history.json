@@ -5083,6 +5083,56 @@
         "title": "/tree/v0.2.1",
         "uniques": 1
       }
+    ],
+    "2026-12-14": [
+      {
+        "count": 4,
+        "path": "/AcTePuKc/Mods-of-Mistria-Installer/pull/1",
+        "title": "/pull/1",
+        "uniques": 4
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/Mods-of-Mistria-Installer/releases/tag/v0.2.4",
+        "title": "/releases/tag/v0.2.4",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Mods-of-Mistria-Installer",
+        "title": "Overview",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Mods-of-Mistria-Installer/blob/main/.gitignore",
+        "title": "/blob/main/.gitignore",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Mods-of-Mistria-Installer/commits",
+        "title": "/commits",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Mods-of-Mistria-Installer/pull/2",
+        "title": "/pull/2",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Mods-of-Mistria-Installer/releases",
+        "title": "/releases",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/Mods-of-Mistria-Installer/tree/v0.2.1",
+        "title": "/tree/v0.2.1",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Mods-of-Mistria-Installer"
