@@ -608,6 +608,20 @@
         "title": "/releases/tag/v0.1.0",
         "uniques": 1
       }
+    ],
+    "2026-12-16": [
+      {
+        "count": 3,
+        "path": "/AcTePuKc/bmfont_studio",
+        "title": "Overview",
+        "uniques": 3
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bmfont_studio/releases/tag/v0.1.0",
+        "title": "/releases/tag/v0.1.0",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/bmfont_studio"
