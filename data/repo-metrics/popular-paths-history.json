@@ -1849,6 +1849,12 @@
         "path": "/AcTePuKc/repo-metrics",
         "title": "Overview",
         "uniques": 2
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/repo-metrics/commits",
+        "title": "/commits",
+        "uniques": 1
       }
     ]
   },

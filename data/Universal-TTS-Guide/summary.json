@@ -1,17 +1,17 @@
 {
-  "clones": 190,
-  "days_tracked": 118,
+  "clones": 194,
+  "days_tracked": 120,
   "last_30_days": {
-    "clones": 74,
-    "unique_cloners_daily_sum": 54,
-    "unique_visitors_daily_sum": 93,
-    "views": 118
+    "clones": 78,
+    "unique_cloners_daily_sum": 57,
+    "unique_visitors_daily_sum": 91,
+    "views": 117
   },
   "last_7_days": {
-    "clones": 33,
-    "unique_cloners_daily_sum": 22,
-    "unique_visitors_daily_sum": 24,
-    "views": 34
+    "clones": 31,
+    "unique_cloners_daily_sum": 21,
+    "unique_visitors_daily_sum": 25,
+    "views": 36
   },
   "repository": "AcTePuKc/Universal-TTS-Guide",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 1
   },
   "tracking_since": "2026-08-18",
-  "unique_cloners_daily_sum": 143,
-  "unique_visitors_daily_sum": 407,
-  "updated_at": "2026-12-16T00:29:26Z",
-  "views": 564
+  "unique_cloners_daily_sum": 146,
+  "unique_visitors_daily_sum": 414,
+  "updated_at": "2026-12-16T15:27:57Z",
+  "views": 572
 }

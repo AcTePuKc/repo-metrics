@@ -4500,9 +4500,9 @@
     ],
     "2026-12-16": [
       {
-        "count": 47,
+        "count": 43,
         "referrer": "Google",
-        "uniques": 40
+        "uniques": 38
       },
       {
         "count": 7,
@@ -4537,6 +4537,11 @@
       {
         "count": 1,
         "referrer": "search.brave.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "yandex.by",
         "uniques": 1
       }
     ]

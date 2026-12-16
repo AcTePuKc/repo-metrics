@@ -1,17 +1,17 @@
 {
-  "clones": 368,
-  "days_tracked": 107,
+  "clones": 370,
+  "days_tracked": 109,
   "last_30_days": {
-    "clones": 24,
-    "unique_cloners_daily_sum": 22,
+    "clones": 22,
+    "unique_cloners_daily_sum": 20,
     "unique_visitors_daily_sum": 9,
     "views": 17
   },
   "last_7_days": {
-    "clones": 4,
-    "unique_cloners_daily_sum": 4,
-    "unique_visitors_daily_sum": 3,
-    "views": 3
+    "clones": 6,
+    "unique_cloners_daily_sum": 6,
+    "unique_visitors_daily_sum": 2,
+    "views": 2
   },
   "repository": "AcTePuKc/travellers-rest-translation-mod",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-08-29",
-  "unique_cloners_daily_sum": 226,
+  "unique_cloners_daily_sum": 228,
   "unique_visitors_daily_sum": 52,
-  "updated_at": "2026-12-16T00:29:26Z",
+  "updated_at": "2026-12-16T15:27:57Z",
   "views": 93
 }

@@ -4392,17 +4392,17 @@
       {
         "count": 80,
         "referrer": "Google",
-        "uniques": 61
+        "uniques": 65
       },
       {
-        "count": 10,
-        "referrer": "chatgpt.com",
-        "uniques": 3
-      },
-      {
-        "count": 7,
+        "count": 9,
         "referrer": "search.brave.com",
         "uniques": 4
+      },
+      {
+        "count": 9,
+        "referrer": "chatgpt.com",
+        "uniques": 3
       },
       {
         "count": 4,
@@ -4416,17 +4416,12 @@
       },
       {
         "count": 2,
-        "referrer": "Bing",
-        "uniques": 2
-      },
-      {
-        "count": 2,
         "referrer": "ecosia.org",
         "uniques": 1
       },
       {
         "count": 1,
-        "referrer": "DuckDuckGo",
+        "referrer": "Bing",
         "uniques": 1
       }
     ]

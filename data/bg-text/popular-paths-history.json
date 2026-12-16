@@ -5040,16 +5040,10 @@
     ],
     "2026-12-16": [
       {
-        "count": 21,
+        "count": 19,
         "path": "/AcTePuKc/bg-text",
         "title": "Overview",
-        "uniques": 15
-      },
-      {
-        "count": 1,
-        "path": "/AcTePuKc/bg-text/blob/a7fcb8a8d7533401a820208b580bdbfd73b012bc/skills/bg-text/SKILL.md",
-        "title": "/blob/a7fcb8a8d7533401a820208b580bdbfd73b012bc/skills/bg-text/SKILL.md",
-        "uniques": 1
+        "uniques": 14
       },
       {
         "count": 1,
@@ -5097,6 +5091,12 @@
         "count": 1,
         "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/references/editorial-grammar.md",
         "title": "/blob/main/skills/bg-text/references/editorial-grammar.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/references/scoring.md",
+        "title": "/blob/main/skills/bg-text/references/scoring.md",
         "uniques": 1
       }
     ]

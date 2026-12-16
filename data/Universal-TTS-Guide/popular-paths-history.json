@@ -6450,10 +6450,10 @@
     ],
     "2026-12-16": [
       {
-        "count": 21,
+        "count": 24,
         "path": "/AcTePuKc/Universal-TTS-Guide",
         "title": "Overview",
-        "uniques": 20
+        "uniques": 23
       },
       {
         "count": 7,
@@ -6462,16 +6462,10 @@
         "uniques": 7
       },
       {
-        "count": 4,
+        "count": 3,
         "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "uniques": 4
-      },
-      {
-        "count": 4,
-        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/guides/3_MODEL_TRAINING.md",
-        "title": "/blob/main/guides/3_MODEL_TRAINING.md",
-        "uniques": 4
+        "uniques": 3
       },
       {
         "count": 3,
@@ -6480,15 +6474,21 @@
         "uniques": 3
       },
       {
-        "count": 2,
+        "count": 3,
         "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/docs/guides/3-model-training.md",
         "title": "/blob/main/docs/guides/3-model-training.md",
-        "uniques": 2
+        "uniques": 3
+      },
+      {
+        "count": 3,
+        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/guides/3_MODEL_TRAINING.md",
+        "title": "/blob/main/guides/3_MODEL_TRAINING.md",
+        "uniques": 3
       },
       {
         "count": 2,
-        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/guides/2_TRAINING_SETUP.md",
-        "title": "/blob/main/guides/2_TRAINING_SETUP.md",
+        "path": "/AcTePuKc/Universal-TTS-Guide/blob/main/guides/5_PACKAGING_AND_SHARING.md",
+        "title": "/blob/main/guides/5_PACKAGING_AND_SHARING.md",
         "uniques": 2
       },
       {

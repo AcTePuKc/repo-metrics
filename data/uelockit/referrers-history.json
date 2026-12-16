@@ -2470,19 +2470,14 @@
     ],
     "2026-12-16": [
       {
-        "count": 13,
+        "count": 14,
         "referrer": "Google",
         "uniques": 12
       },
       {
-        "count": 9,
+        "count": 13,
         "referrer": "chatgpt.com",
-        "uniques": 6
-      },
-      {
-        "count": 2,
-        "referrer": "github.com",
-        "uniques": 1
+        "uniques": 8
       },
       {
         "count": 1,

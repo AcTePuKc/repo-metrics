@@ -3480,14 +3480,14 @@
     ],
     "2026-12-16": [
       {
-        "count": 14,
+        "count": 18,
         "referrer": "chatgpt.com",
-        "uniques": 12
+        "uniques": 15
       },
       {
-        "count": 11,
+        "count": 13,
         "referrer": "Google",
-        "uniques": 9
+        "uniques": 10
       },
       {
         "count": 2,

@@ -2910,10 +2910,10 @@
     ],
     "2026-12-16": [
       {
-        "count": 5,
+        "count": 6,
         "path": "/AcTePuKc/the-planetcrafter-translation-mod",
         "title": "Overview",
-        "uniques": 5
+        "uniques": 6
       },
       {
         "count": 3,
@@ -2929,8 +2929,8 @@
       },
       {
         "count": 1,
-        "path": "/AcTePuKc/the-planetcrafter-translation-mod/releases/tag/v0.2.2",
-        "title": "/releases/tag/v0.2.2",
+        "path": "/AcTePuKc/the-planetcrafter-translation-mod/blob/main/docs/github-nexus-publishing.md",
+        "title": "/blob/main/docs/github-nexus-publishing.md",
         "uniques": 1
       }
     ]

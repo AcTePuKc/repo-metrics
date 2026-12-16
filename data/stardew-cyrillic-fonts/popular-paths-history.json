@@ -2471,10 +2471,10 @@
     ],
     "2026-12-16": [
       {
-        "count": 2,
+        "count": 4,
         "path": "/AcTePuKc/stardew-cyrillic-fonts/blob/main/README.md",
         "title": "/blob/main/README.md",
-        "uniques": 1
+        "uniques": 3
       },
       {
         "count": 1,
@@ -2484,8 +2484,32 @@
       },
       {
         "count": 1,
+        "path": "/AcTePuKc/stardew-cyrillic-fonts/blob/main/russian-bg-bold-work/OfficialRussianCyrillicBGBoldPrototypeV1.ttf",
+        "title": "/blob/main/russian-bg-bold-work/OfficialRussianCyrillicBGBoldPrototypeV1.ttf",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/stardew-cyrillic-fonts/blob/main/russian-bg-work/OfficialRussianCyrillicBGPrototypeV2.ttf",
+        "title": "/blob/main/russian-bg-work/OfficialRussianCyrillicBGPrototypeV2.ttf",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/stardew-cyrillic-fonts/blob/main/russian-bg-work/RussianCyrillicBGPrototypeV2.ttf",
+        "title": "/blob/main/russian-bg-work/RussianCyrillicBGPrototypeV2.ttf",
+        "uniques": 1
+      },
+      {
+        "count": 1,
         "path": "/AcTePuKc/stardew-cyrillic-fonts/tree/main/russian-bg-bold-work",
         "title": "/tree/main/russian-bg-bold-work",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/stardew-cyrillic-fonts/tree/main/russian-bg-work",
+        "title": "/tree/main/russian-bg-work",
         "uniques": 1
       }
     ]
