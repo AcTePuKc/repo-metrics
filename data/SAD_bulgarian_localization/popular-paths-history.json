@@ -377,6 +377,14 @@
         "title": "Overview",
         "uniques": 1
       }
+    ],
+    "2026-12-17": [
+      {
+        "count": 1,
+        "path": "/AcTePuKc/SAD_bulgarian_localization",
+        "title": "Overview",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/SAD_bulgarian_localization"
