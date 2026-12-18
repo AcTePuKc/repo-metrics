@@ -1,16 +1,16 @@
 {
-  "clones": 386,
-  "days_tracked": 122,
+  "clones": 390,
+  "days_tracked": 123,
   "last_30_days": {
-    "clones": 171,
-    "unique_cloners_daily_sum": 87,
-    "unique_visitors_daily_sum": 32,
-    "views": 85
+    "clones": 174,
+    "unique_cloners_daily_sum": 90,
+    "unique_visitors_daily_sum": 29,
+    "views": 77
   },
   "last_7_days": {
-    "clones": 22,
-    "unique_cloners_daily_sum": 13,
-    "unique_visitors_daily_sum": 7,
+    "clones": 24,
+    "unique_cloners_daily_sum": 15,
+    "unique_visitors_daily_sum": 6,
     "views": 30
   },
   "repository": "AcTePuKc/bg-text",
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-08-17",
-  "unique_cloners_daily_sum": 252,
-  "unique_visitors_daily_sum": 112,
-  "updated_at": "2026-12-17T11:02:20Z",
-  "views": 280
+  "unique_cloners_daily_sum": 256,
+  "unique_visitors_daily_sum": 113,
+  "updated_at": "2026-12-18T10:38:13Z",
+  "views": 282
 }

@@ -950,6 +950,13 @@
         "referrer": "yandex.ru",
         "uniques": 3
       }
+    ],
+    "2026-12-18": [
+      {
+        "count": 5,
+        "referrer": "yandex.ru",
+        "uniques": 3
+      }
     ]
   },
   "repository": "AcTePuKc/stardew-cyrillic-fonts"
