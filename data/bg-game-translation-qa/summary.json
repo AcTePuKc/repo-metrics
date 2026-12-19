@@ -1,17 +1,17 @@
 {
-  "clones": 172,
-  "days_tracked": 123,
+  "clones": 176,
+  "days_tracked": 124,
   "last_30_days": {
-    "clones": 55,
-    "unique_cloners_daily_sum": 43,
+    "clones": 59,
+    "unique_cloners_daily_sum": 46,
     "unique_visitors_daily_sum": 17,
     "views": 22
   },
   "last_7_days": {
-    "clones": 12,
-    "unique_cloners_daily_sum": 7,
-    "unique_visitors_daily_sum": 6,
-    "views": 6
+    "clones": 10,
+    "unique_cloners_daily_sum": 8,
+    "unique_visitors_daily_sum": 4,
+    "views": 4
   },
   "repository": "AcTePuKc/bg-game-translation-qa",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-08-17",
-  "unique_cloners_daily_sum": 131,
+  "unique_cloners_daily_sum": 134,
   "unique_visitors_daily_sum": 30,
-  "updated_at": "2026-12-18T10:38:13Z",
+  "updated_at": "2026-12-19T10:08:08Z",
   "views": 36
 }

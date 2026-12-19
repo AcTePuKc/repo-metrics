@@ -453,6 +453,23 @@
         "referrer": "github.com",
         "uniques": 1
       }
+    ],
+    "2026-12-19": [
+      {
+        "count": 3,
+        "referrer": "Google",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "DuckDuckGo",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/stardew-valley-bg"
