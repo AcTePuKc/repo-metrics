@@ -1,17 +1,17 @@
 {
-  "clones": 223,
-  "days_tracked": 114,
+  "clones": 225,
+  "days_tracked": 115,
   "last_30_days": {
-    "clones": 144,
-    "unique_cloners_daily_sum": 18,
-    "unique_visitors_daily_sum": 5,
-    "views": 5
+    "clones": 146,
+    "unique_cloners_daily_sum": 20,
+    "unique_visitors_daily_sum": 7,
+    "views": 7
   },
   "last_7_days": {
-    "clones": 139,
-    "unique_cloners_daily_sum": 13,
-    "unique_visitors_daily_sum": 3,
-    "views": 3
+    "clones": 141,
+    "unique_cloners_daily_sum": 15,
+    "unique_visitors_daily_sum": 4,
+    "views": 4
   },
   "repository": "AcTePuKc/FieldsOfMistria-Mods",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-08-27",
-  "unique_cloners_daily_sum": 86,
-  "unique_visitors_daily_sum": 18,
-  "updated_at": "2026-12-19T10:08:08Z",
-  "views": 22
+  "unique_cloners_daily_sum": 88,
+  "unique_visitors_daily_sum": 20,
+  "updated_at": "2026-12-20T10:13:47Z",
+  "views": 24
 }

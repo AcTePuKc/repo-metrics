@@ -4690,6 +4690,58 @@
         "referrer": "yandex.by",
         "uniques": 1
       }
+    ],
+    "2026-12-20": [
+      {
+        "count": 44,
+        "referrer": "Google",
+        "uniques": 40
+      },
+      {
+        "count": 10,
+        "referrer": "chatgpt.com",
+        "uniques": 10
+      },
+      {
+        "count": 3,
+        "referrer": "Bing",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "referrer": "yandex.ru",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "referrer": "DuckDuckGo",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "Yahoo",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "nexusmods.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "search.brave.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "yandex.by",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/LocresStudio"
