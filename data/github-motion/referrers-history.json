@@ -812,6 +812,13 @@
         "referrer": "Bing",
         "uniques": 2
       }
+    ],
+    "2026-12-21": [
+      {
+        "count": 2,
+        "referrer": "Bing",
+        "uniques": 2
+      }
     ]
   },
   "repository": "AcTePuKc/github-motion"

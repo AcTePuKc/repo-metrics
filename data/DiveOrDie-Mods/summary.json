@@ -1,17 +1,17 @@
 {
   "clones": 73,
-  "days_tracked": 125,
+  "days_tracked": 126,
   "last_30_days": {
-    "clones": 19,
-    "unique_cloners_daily_sum": 18,
+    "clones": 18,
+    "unique_cloners_daily_sum": 17,
     "unique_visitors_daily_sum": 3,
     "views": 5
   },
   "last_7_days": {
     "clones": 2,
     "unique_cloners_daily_sum": 2,
-    "unique_visitors_daily_sum": 2,
-    "views": 2
+    "unique_visitors_daily_sum": 1,
+    "views": 1
   },
   "repository": "AcTePuKc/DiveOrDie-Mods",
   "repository_snapshot": {
@@ -23,6 +23,6 @@
   "tracking_since": "2026-08-17",
   "unique_cloners_daily_sum": 69,
   "unique_visitors_daily_sum": 63,
-  "updated_at": "2026-12-20T10:13:47Z",
+  "updated_at": "2026-12-21T11:57:36Z",
   "views": 79
 }

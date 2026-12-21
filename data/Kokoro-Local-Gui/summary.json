@@ -1,17 +1,17 @@
 {
-  "clones": 445,
-  "days_tracked": 124,
+  "clones": 452,
+  "days_tracked": 125,
   "last_30_days": {
-    "clones": 143,
-    "unique_cloners_daily_sum": 126,
-    "unique_visitors_daily_sum": 288,
-    "views": 452
+    "clones": 147,
+    "unique_cloners_daily_sum": 129,
+    "unique_visitors_daily_sum": 308,
+    "views": 495
   },
   "last_7_days": {
-    "clones": 40,
-    "unique_cloners_daily_sum": 39,
-    "unique_visitors_daily_sum": 82,
-    "views": 124
+    "clones": 42,
+    "unique_cloners_daily_sum": 40,
+    "unique_visitors_daily_sum": 102,
+    "views": 161
   },
   "repository": "AcTePuKc/Kokoro-Local-Gui",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 3
   },
   "tracking_since": "2026-08-18",
-  "unique_cloners_daily_sum": 386,
-  "unique_visitors_daily_sum": 1543,
-  "updated_at": "2026-12-20T10:13:47Z",
-  "views": 2647
+  "unique_cloners_daily_sum": 392,
+  "unique_visitors_daily_sum": 1570,
+  "updated_at": "2026-12-21T11:57:36Z",
+  "views": 2699
 }
