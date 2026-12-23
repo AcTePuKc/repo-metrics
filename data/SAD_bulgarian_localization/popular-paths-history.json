@@ -425,6 +425,14 @@
         "title": "Overview",
         "uniques": 2
       }
+    ],
+    "2026-12-23": [
+      {
+        "count": 2,
+        "path": "/AcTePuKc/SAD_bulgarian_localization",
+        "title": "Overview",
+        "uniques": 2
+      }
     ]
   },
   "repository": "AcTePuKc/SAD_bulgarian_localization"

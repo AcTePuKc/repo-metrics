@@ -1,17 +1,17 @@
 {
   "clones": 37,
-  "days_tracked": 127,
+  "days_tracked": 128,
   "last_30_days": {
     "clones": 10,
     "unique_cloners_daily_sum": 10,
-    "unique_visitors_daily_sum": 5,
-    "views": 5
+    "unique_visitors_daily_sum": 6,
+    "views": 15
   },
   "last_7_days": {
-    "clones": 2,
-    "unique_cloners_daily_sum": 2,
-    "unique_visitors_daily_sum": 0,
-    "views": 0
+    "clones": 1,
+    "unique_cloners_daily_sum": 1,
+    "unique_visitors_daily_sum": 1,
+    "views": 10
   },
   "repository": "AcTePuKc/bmfont_studio",
   "repository_snapshot": {
@@ -22,7 +22,7 @@
   },
   "tracking_since": "2026-08-17",
   "unique_cloners_daily_sum": 37,
-  "unique_visitors_daily_sum": 8,
-  "updated_at": "2026-12-22T11:44:26Z",
-  "views": 8
+  "unique_visitors_daily_sum": 9,
+  "updated_at": "2026-12-23T11:36:32Z",
+  "views": 18
 }

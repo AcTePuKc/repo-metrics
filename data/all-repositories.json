@@ -1,11 +1,11 @@
 {
   "last_30_days": {
-    "clones": 3049,
-    "views": 2162
+    "clones": 3090,
+    "views": 2175
   },
   "last_7_days": {
-    "clones": 1205,
-    "views": 589
+    "clones": 1224,
+    "views": 620
   },
   "repositories": {
     "AcTePuKc/AcTePuKc": {
@@ -32,10 +32,10 @@
       "views": 23
     },
     "AcTePuKc/Angela-WebDesign": {
-      "clones": 40,
+      "clones": 41,
       "last_30_days": {
-        "clones": 9,
-        "unique_cloners_daily_sum": 9,
+        "clones": 10,
+        "unique_cloners_daily_sum": 10,
         "unique_visitors_daily_sum": 1,
         "views": 1
       },
@@ -57,8 +57,8 @@
     "AcTePuKc/Chatterb0x": {
       "clones": 14,
       "last_30_days": {
-        "clones": 2,
-        "unique_cloners_daily_sum": 2,
+        "clones": 1,
+        "unique_cloners_daily_sum": 1,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -78,18 +78,18 @@
       "views": 1
     },
     "AcTePuKc/Chatterbox-TTS-UI": {
-      "clones": 505,
+      "clones": 506,
       "last_30_days": {
-        "clones": 151,
-        "unique_cloners_daily_sum": 130,
-        "unique_visitors_daily_sum": 263,
-        "views": 437
+        "clones": 150,
+        "unique_cloners_daily_sum": 129,
+        "unique_visitors_daily_sum": 255,
+        "views": 427
       },
       "last_7_days": {
-        "clones": 47,
-        "unique_cloners_daily_sum": 41,
-        "unique_visitors_daily_sum": 48,
-        "views": 78
+        "clones": 32,
+        "unique_cloners_daily_sum": 28,
+        "unique_visitors_daily_sum": 49,
+        "views": 79
       },
       "repository_snapshot": {
         "forks": 1,
@@ -98,7 +98,7 @@
         "watchers": 1
       },
       "tracking_since": "2026-08-17",
-      "views": 2589
+      "views": 2598
     },
     "AcTePuKc/Dispatch-Bulgarian-Localization": {
       "clones": 101,
@@ -157,8 +157,8 @@
       "last_7_days": {
         "clones": 0,
         "unique_cloners_daily_sum": 0,
-        "unique_visitors_daily_sum": 1,
-        "views": 1
+        "unique_visitors_daily_sum": 0,
+        "views": 0
       },
       "repository_snapshot": {
         "forks": 0,
@@ -170,18 +170,18 @@
       "views": 11
     },
     "AcTePuKc/FieldsOfMistria-Mods": {
-      "clones": 226,
+      "clones": 227,
       "last_30_days": {
-        "clones": 146,
-        "unique_cloners_daily_sum": 20,
-        "unique_visitors_daily_sum": 7,
-        "views": 7
+        "clones": 147,
+        "unique_cloners_daily_sum": 21,
+        "unique_visitors_daily_sum": 6,
+        "views": 6
       },
       "last_7_days": {
         "clones": 142,
         "unique_cloners_daily_sum": 16,
-        "unique_visitors_daily_sum": 3,
-        "views": 3
+        "unique_visitors_daily_sum": 2,
+        "views": 2
       },
       "repository_snapshot": {
         "forks": 0,
@@ -193,15 +193,15 @@
       "views": 24
     },
     "AcTePuKc/FoundryL10n": {
-      "clones": 392,
+      "clones": 393,
       "last_30_days": {
-        "clones": 93,
-        "unique_cloners_daily_sum": 46,
-        "unique_visitors_daily_sum": 6,
-        "views": 9
+        "clones": 94,
+        "unique_cloners_daily_sum": 47,
+        "unique_visitors_daily_sum": 5,
+        "views": 8
       },
       "last_7_days": {
-        "clones": 44,
+        "clones": 43,
         "unique_cloners_daily_sum": 12,
         "unique_visitors_daily_sum": 1,
         "views": 1
@@ -216,16 +216,16 @@
       "views": 58
     },
     "AcTePuKc/GK2-Mod-Framework": {
-      "clones": 111,
+      "clones": 112,
       "last_30_days": {
-        "clones": 6,
-        "unique_cloners_daily_sum": 5,
+        "clones": 7,
+        "unique_cloners_daily_sum": 6,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
       "last_7_days": {
-        "clones": 0,
-        "unique_cloners_daily_sum": 0,
+        "clones": 1,
+        "unique_cloners_daily_sum": 1,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -262,18 +262,18 @@
       "views": 0
     },
     "AcTePuKc/GraveyardKeeper2-Mods": {
-      "clones": 213,
+      "clones": 218,
       "last_30_days": {
-        "clones": 27,
-        "unique_cloners_daily_sum": 21,
-        "unique_visitors_daily_sum": 80,
-        "views": 120
+        "clones": 32,
+        "unique_cloners_daily_sum": 25,
+        "unique_visitors_daily_sum": 78,
+        "views": 117
       },
       "last_7_days": {
-        "clones": 20,
-        "unique_cloners_daily_sum": 15,
-        "unique_visitors_daily_sum": 21,
-        "views": 26
+        "clones": 24,
+        "unique_cloners_daily_sum": 18,
+        "unique_visitors_daily_sum": 20,
+        "views": 25
       },
       "repository_snapshot": {
         "forks": 0,
@@ -282,7 +282,7 @@
         "watchers": 0
       },
       "tracking_since": "2026-09-13",
-      "views": 238
+      "views": 240
     },
     "AcTePuKc/HatMP": {
       "clones": 90,
@@ -354,18 +354,18 @@
       "views": 4
     },
     "AcTePuKc/Kokoro-Local-Gui": {
-      "clones": 458,
+      "clones": 459,
       "last_30_days": {
-        "clones": 151,
-        "unique_cloners_daily_sum": 132,
-        "unique_visitors_daily_sum": 312,
-        "views": 510
+        "clones": 150,
+        "unique_cloners_daily_sum": 131,
+        "unique_visitors_daily_sum": 325,
+        "views": 532
       },
       "last_7_days": {
-        "clones": 44,
-        "unique_cloners_daily_sum": 41,
-        "unique_visitors_daily_sum": 114,
-        "views": 183
+        "clones": 35,
+        "unique_cloners_daily_sum": 33,
+        "unique_visitors_daily_sum": 125,
+        "views": 207
       },
       "repository_snapshot": {
         "forks": 4,
@@ -374,7 +374,7 @@
         "watchers": 3
       },
       "tracking_since": "2026-08-18",
-      "views": 2731
+      "views": 2769
     },
     "AcTePuKc/Little-Geeky-s-Learning-UI": {
       "clones": 8,
@@ -404,14 +404,14 @@
       "last_30_days": {
         "clones": 223,
         "unique_cloners_daily_sum": 54,
-        "unique_visitors_daily_sum": 201,
-        "views": 373
+        "unique_visitors_daily_sum": 202,
+        "views": 383
       },
       "last_7_days": {
         "clones": 11,
         "unique_cloners_daily_sum": 10,
         "unique_visitors_daily_sum": 39,
-        "views": 77
+        "views": 83
       },
       "repository_snapshot": {
         "forks": 0,
@@ -420,21 +420,21 @@
         "watchers": 0
       },
       "tracking_since": "2026-08-17",
-      "views": 2383
+      "views": 2400
     },
     "AcTePuKc/Mods-of-Mistria-Installer": {
-      "clones": 1832,
+      "clones": 1835,
       "last_30_days": {
-        "clones": 278,
-        "unique_cloners_daily_sum": 114,
-        "unique_visitors_daily_sum": 50,
-        "views": 55
+        "clones": 277,
+        "unique_cloners_daily_sum": 113,
+        "unique_visitors_daily_sum": 34,
+        "views": 39
       },
       "last_7_days": {
-        "clones": 227,
-        "unique_cloners_daily_sum": 65,
-        "unique_visitors_daily_sum": 16,
-        "views": 21
+        "clones": 229,
+        "unique_cloners_daily_sum": 67,
+        "unique_visitors_daily_sum": 19,
+        "views": 24
       },
       "repository_snapshot": {
         "forks": 1,
@@ -443,21 +443,21 @@
         "watchers": 0
       },
       "tracking_since": "2026-08-18",
-      "views": 405
+      "views": 408
     },
     "AcTePuKc/MrPrepper-Mods": {
-      "clones": 243,
+      "clones": 244,
       "last_30_days": {
-        "clones": 17,
-        "unique_cloners_daily_sum": 15,
-        "unique_visitors_daily_sum": 19,
-        "views": 35
+        "clones": 18,
+        "unique_cloners_daily_sum": 16,
+        "unique_visitors_daily_sum": 20,
+        "views": 41
       },
       "last_7_days": {
         "clones": 4,
         "unique_cloners_daily_sum": 4,
-        "unique_visitors_daily_sum": 6,
-        "views": 19
+        "unique_visitors_daily_sum": 8,
+        "views": 26
       },
       "repository_snapshot": {
         "forks": 0,
@@ -466,7 +466,7 @@
         "watchers": 0
       },
       "tracking_since": "2026-08-18",
-      "views": 153
+      "views": 160
     },
     "AcTePuKc/Necesse-Lang-Translator": {
       "clones": 254,
@@ -492,16 +492,16 @@
       "views": 29
     },
     "AcTePuKc/Nightwater-Bulgarian-Localization": {
-      "clones": 157,
+      "clones": 161,
       "last_30_days": {
-        "clones": 8,
-        "unique_cloners_daily_sum": 8,
+        "clones": 12,
+        "unique_cloners_daily_sum": 12,
         "unique_visitors_daily_sum": 2,
         "views": 2
       },
       "last_7_days": {
-        "clones": 1,
-        "unique_cloners_daily_sum": 1,
+        "clones": 5,
+        "unique_cloners_daily_sum": 5,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -515,15 +515,15 @@
       "views": 4
     },
     "AcTePuKc/ONI-Mods-TestFix": {
-      "clones": 299,
+      "clones": 301,
       "last_30_days": {
-        "clones": 31,
-        "unique_cloners_daily_sum": 19,
-        "unique_visitors_daily_sum": 8,
-        "views": 9
+        "clones": 33,
+        "unique_cloners_daily_sum": 20,
+        "unique_visitors_daily_sum": 7,
+        "views": 8
       },
       "last_7_days": {
-        "clones": 8,
+        "clones": 6,
         "unique_cloners_daily_sum": 4,
         "unique_visitors_daily_sum": 1,
         "views": 1
@@ -546,8 +546,8 @@
         "views": 3
       },
       "last_7_days": {
-        "clones": 5,
-        "unique_cloners_daily_sum": 5,
+        "clones": 4,
+        "unique_cloners_daily_sum": 4,
         "unique_visitors_daily_sum": 1,
         "views": 2
       },
@@ -561,7 +561,7 @@
       "views": 8
     },
     "AcTePuKc/SAD_bulgarian_localization": {
-      "clones": 44,
+      "clones": 45,
       "last_30_days": {
         "clones": 8,
         "unique_cloners_daily_sum": 8,
@@ -569,10 +569,10 @@
         "views": 2
       },
       "last_7_days": {
-        "clones": 2,
-        "unique_cloners_daily_sum": 2,
-        "unique_visitors_daily_sum": 2,
-        "views": 2
+        "clones": 3,
+        "unique_cloners_daily_sum": 3,
+        "unique_visitors_daily_sum": 1,
+        "views": 1
       },
       "repository_snapshot": {
         "forks": 0,
@@ -722,16 +722,16 @@
       "views": 0
     },
     "AcTePuKc/Stranded-FanGenerations": {
-      "clones": 35,
+      "clones": 36,
       "last_30_days": {
-        "clones": 7,
-        "unique_cloners_daily_sum": 7,
+        "clones": 8,
+        "unique_cloners_daily_sum": 8,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
       "last_7_days": {
-        "clones": 0,
-        "unique_cloners_daily_sum": 0,
+        "clones": 1,
+        "unique_cloners_daily_sum": 1,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -768,18 +768,18 @@
       "views": 46
     },
     "AcTePuKc/Universal-TTS-Guide": {
-      "clones": 207,
+      "clones": 208,
       "last_30_days": {
-        "clones": 86,
-        "unique_cloners_daily_sum": 63,
-        "unique_visitors_daily_sum": 94,
+        "clones": 87,
+        "unique_cloners_daily_sum": 64,
+        "unique_visitors_daily_sum": 92,
         "views": 120
       },
       "last_7_days": {
-        "clones": 15,
-        "unique_cloners_daily_sum": 13,
-        "unique_visitors_daily_sum": 23,
-        "views": 31
+        "clones": 14,
+        "unique_cloners_daily_sum": 12,
+        "unique_visitors_daily_sum": 21,
+        "views": 30
       },
       "repository_snapshot": {
         "forks": 3,
@@ -788,7 +788,7 @@
         "watchers": 1
       },
       "tracking_since": "2026-08-18",
-      "views": 599
+      "views": 602
     },
     "AcTePuKc/Witcher3StringEditor": {
       "clones": 94,
@@ -799,8 +799,8 @@
         "views": 0
       },
       "last_7_days": {
-        "clones": 7,
-        "unique_cloners_daily_sum": 4,
+        "clones": 5,
+        "unique_cloners_daily_sum": 3,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -814,16 +814,16 @@
       "views": 3
     },
     "AcTePuKc/bg-game-localization-guide": {
-      "clones": 95,
+      "clones": 97,
       "last_30_days": {
-        "clones": 95,
-        "unique_cloners_daily_sum": 56,
+        "clones": 97,
+        "unique_cloners_daily_sum": 58,
         "unique_visitors_daily_sum": 1,
         "views": 1
       },
       "last_7_days": {
-        "clones": 3,
-        "unique_cloners_daily_sum": 3,
+        "clones": 4,
+        "unique_cloners_daily_sum": 4,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -839,14 +839,14 @@
     "AcTePuKc/bg-game-translation-qa": {
       "clones": 179,
       "last_30_days": {
-        "clones": 57,
-        "unique_cloners_daily_sum": 44,
-        "unique_visitors_daily_sum": 18,
-        "views": 54
+        "clones": 53,
+        "unique_cloners_daily_sum": 40,
+        "unique_visitors_daily_sum": 17,
+        "views": 53
       },
       "last_7_days": {
-        "clones": 12,
-        "unique_cloners_daily_sum": 10,
+        "clones": 11,
+        "unique_cloners_daily_sum": 9,
         "unique_visitors_daily_sum": 2,
         "views": 33
       },
@@ -860,16 +860,16 @@
       "views": 68
     },
     "AcTePuKc/bg-text": {
-      "clones": 411,
+      "clones": 416,
       "last_30_days": {
-        "clones": 172,
-        "unique_cloners_daily_sum": 86,
-        "unique_visitors_daily_sum": 30,
-        "views": 81
+        "clones": 177,
+        "unique_cloners_daily_sum": 90,
+        "unique_visitors_daily_sum": 31,
+        "views": 82
       },
       "last_7_days": {
-        "clones": 31,
-        "unique_cloners_daily_sum": 22,
+        "clones": 34,
+        "unique_cloners_daily_sum": 24,
         "unique_visitors_daily_sum": 7,
         "views": 34
       },
@@ -880,21 +880,21 @@
         "watchers": 0
       },
       "tracking_since": "2026-08-17",
-      "views": 289
+      "views": 290
     },
     "AcTePuKc/bg_g2p_builder": {
-      "clones": 129,
+      "clones": 132,
       "last_30_days": {
-        "clones": 63,
-        "unique_cloners_daily_sum": 61,
-        "unique_visitors_daily_sum": 13,
-        "views": 32
+        "clones": 60,
+        "unique_cloners_daily_sum": 58,
+        "unique_visitors_daily_sum": 12,
+        "views": 27
       },
       "last_7_days": {
-        "clones": 6,
-        "unique_cloners_daily_sum": 5,
-        "unique_visitors_daily_sum": 0,
-        "views": 0
+        "clones": 8,
+        "unique_cloners_daily_sum": 7,
+        "unique_visitors_daily_sum": 2,
+        "views": 2
       },
       "repository_snapshot": {
         "forks": 0,
@@ -903,21 +903,21 @@
         "watchers": 0
       },
       "tracking_since": "2026-08-18",
-      "views": 81
+      "views": 83
     },
     "AcTePuKc/bmfont_studio": {
       "clones": 37,
       "last_30_days": {
         "clones": 10,
         "unique_cloners_daily_sum": 10,
-        "unique_visitors_daily_sum": 5,
-        "views": 5
+        "unique_visitors_daily_sum": 6,
+        "views": 15
       },
       "last_7_days": {
-        "clones": 2,
-        "unique_cloners_daily_sum": 2,
-        "unique_visitors_daily_sum": 0,
-        "views": 0
+        "clones": 1,
+        "unique_cloners_daily_sum": 1,
+        "unique_visitors_daily_sum": 1,
+        "views": 10
       },
       "repository_snapshot": {
         "forks": 0,
@@ -926,7 +926,7 @@
         "watchers": 0
       },
       "tracking_since": "2026-08-17",
-      "views": 8
+      "views": 18
     },
     "AcTePuKc/cantorsdust-stardewmods": {
       "clones": 20,
@@ -998,10 +998,10 @@
       "views": 20
     },
     "AcTePuKc/colorization_project": {
-      "clones": 56,
+      "clones": 57,
       "last_30_days": {
-        "clones": 8,
-        "unique_cloners_daily_sum": 6,
+        "clones": 9,
+        "unique_cloners_daily_sum": 7,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1021,16 +1021,16 @@
       "views": 0
     },
     "AcTePuKc/cutscene-locator": {
-      "clones": 305,
+      "clones": 306,
       "last_30_days": {
-        "clones": 42,
-        "unique_cloners_daily_sum": 27,
+        "clones": 43,
+        "unique_cloners_daily_sum": 28,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
       "last_7_days": {
-        "clones": 15,
-        "unique_cloners_daily_sum": 10,
+        "clones": 16,
+        "unique_cloners_daily_sum": 11,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1067,16 +1067,16 @@
       "views": 2
     },
     "AcTePuKc/davethediver-bulgarian-mod": {
-      "clones": 52,
+      "clones": 53,
       "last_30_days": {
-        "clones": 12,
-        "unique_cloners_daily_sum": 11,
+        "clones": 11,
+        "unique_cloners_daily_sum": 10,
         "unique_visitors_daily_sum": 6,
         "views": 8
       },
       "last_7_days": {
-        "clones": 5,
-        "unique_cloners_daily_sum": 4,
+        "clones": 6,
+        "unique_cloners_daily_sum": 5,
         "unique_visitors_daily_sum": 2,
         "views": 2
       },
@@ -1100,8 +1100,8 @@
       "last_7_days": {
         "clones": 3,
         "unique_cloners_daily_sum": 3,
-        "unique_visitors_daily_sum": 1,
-        "views": 1
+        "unique_visitors_daily_sum": 0,
+        "views": 0
       },
       "repository_snapshot": {
         "forks": 0,
@@ -1121,8 +1121,8 @@
         "views": 0
       },
       "last_7_days": {
-        "clones": 3,
-        "unique_cloners_daily_sum": 3,
+        "clones": 2,
+        "unique_cloners_daily_sum": 2,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1136,10 +1136,10 @@
       "views": 9
     },
     "AcTePuKc/github-motion": {
-      "clones": 50,
+      "clones": 51,
       "last_30_days": {
-        "clones": 11,
-        "unique_cloners_daily_sum": 10,
+        "clones": 12,
+        "unique_cloners_daily_sum": 11,
         "unique_visitors_daily_sum": 8,
         "views": 16
       },
@@ -1167,8 +1167,8 @@
         "views": 0
       },
       "last_7_days": {
-        "clones": 4,
-        "unique_cloners_daily_sum": 2,
+        "clones": 2,
+        "unique_cloners_daily_sum": 1,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1182,16 +1182,16 @@
       "views": 1
     },
     "AcTePuKc/icon-image-resizer": {
-      "clones": 41,
+      "clones": 44,
       "last_30_days": {
-        "clones": 5,
-        "unique_cloners_daily_sum": 5,
+        "clones": 8,
+        "unique_cloners_daily_sum": 8,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
       "last_7_days": {
-        "clones": 0,
-        "unique_cloners_daily_sum": 0,
+        "clones": 3,
+        "unique_cloners_daily_sum": 3,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1205,7 +1205,7 @@
       "views": 0
     },
     "AcTePuKc/learn-gdscript": {
-      "clones": 44,
+      "clones": 46,
       "last_30_days": {
         "clones": 13,
         "unique_cloners_daily_sum": 9,
@@ -1213,8 +1213,8 @@
         "views": 0
       },
       "last_7_days": {
-        "clones": 1,
-        "unique_cloners_daily_sum": 1,
+        "clones": 3,
+        "unique_cloners_daily_sum": 2,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1228,18 +1228,18 @@
       "views": 5
     },
     "AcTePuKc/local-translation-starter": {
-      "clones": 87,
+      "clones": 94,
       "last_30_days": {
-        "clones": 87,
-        "unique_cloners_daily_sum": 37,
-        "unique_visitors_daily_sum": 1,
-        "views": 1
+        "clones": 94,
+        "unique_cloners_daily_sum": 43,
+        "unique_visitors_daily_sum": 2,
+        "views": 2
       },
       "last_7_days": {
-        "clones": 87,
-        "unique_cloners_daily_sum": 37,
-        "unique_visitors_daily_sum": 1,
-        "views": 1
+        "clones": 94,
+        "unique_cloners_daily_sum": 43,
+        "unique_visitors_daily_sum": 2,
+        "views": 2
       },
       "repository_snapshot": {
         "forks": 0,
@@ -1248,7 +1248,7 @@
         "watchers": 0
       },
       "tracking_since": "2026-12-08",
-      "views": 1
+      "views": 2
     },
     "AcTePuKc/locflow": {
       "clones": 57,
@@ -1259,8 +1259,8 @@
         "views": 1
       },
       "last_7_days": {
-        "clones": 5,
-        "unique_cloners_daily_sum": 4,
+        "clones": 3,
+        "unique_cloners_daily_sum": 3,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1305,8 +1305,8 @@
         "views": 0
       },
       "last_7_days": {
-        "clones": 6,
-        "unique_cloners_daily_sum": 4,
+        "clones": 4,
+        "unique_cloners_daily_sum": 3,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1320,18 +1320,18 @@
       "views": 0
     },
     "AcTePuKc/repo-metrics": {
-      "clones": 1416,
+      "clones": 1439,
       "last_30_days": {
-        "clones": 304,
-        "unique_cloners_daily_sum": 177,
+        "clones": 305,
+        "unique_cloners_daily_sum": 179,
         "unique_visitors_daily_sum": 6,
         "views": 6
       },
       "last_7_days": {
-        "clones": 27,
-        "unique_cloners_daily_sum": 19,
-        "unique_visitors_daily_sum": 2,
-        "views": 2
+        "clones": 48,
+        "unique_cloners_daily_sum": 30,
+        "unique_visitors_daily_sum": 1,
+        "views": 1
       },
       "repository_snapshot": {
         "forks": 0,
@@ -1343,18 +1343,18 @@
       "views": 40
     },
     "AcTePuKc/stardew-cyrillic-fonts": {
-      "clones": 74,
+      "clones": 76,
       "last_30_days": {
-        "clones": 33,
-        "unique_cloners_daily_sum": 17,
-        "unique_visitors_daily_sum": 6,
-        "views": 13
+        "clones": 35,
+        "unique_cloners_daily_sum": 19,
+        "unique_visitors_daily_sum": 5,
+        "views": 12
       },
       "last_7_days": {
         "clones": 7,
         "unique_cloners_daily_sum": 7,
-        "unique_visitors_daily_sum": 1,
-        "views": 6
+        "unique_visitors_daily_sum": 0,
+        "views": 0
       },
       "repository_snapshot": {
         "forks": 0,
@@ -1366,18 +1366,18 @@
       "views": 43
     },
     "AcTePuKc/stardew-valley-bg": {
-      "clones": 261,
+      "clones": 265,
       "last_30_days": {
-        "clones": 16,
-        "unique_cloners_daily_sum": 14,
+        "clones": 20,
+        "unique_cloners_daily_sum": 18,
         "unique_visitors_daily_sum": 10,
         "views": 28
       },
       "last_7_days": {
-        "clones": 2,
-        "unique_cloners_daily_sum": 2,
-        "unique_visitors_daily_sum": 3,
-        "views": 5
+        "clones": 5,
+        "unique_cloners_daily_sum": 5,
+        "unique_visitors_daily_sum": 1,
+        "views": 3
       },
       "repository_snapshot": {
         "forks": 0,
@@ -1414,16 +1414,16 @@
     "AcTePuKc/the-planetcrafter-translation-mod": {
       "clones": 360,
       "last_30_days": {
-        "clones": 258,
-        "unique_cloners_daily_sum": 119,
-        "unique_visitors_daily_sum": 23,
-        "views": 23
+        "clones": 257,
+        "unique_cloners_daily_sum": 118,
+        "unique_visitors_daily_sum": 22,
+        "views": 22
       },
       "last_7_days": {
-        "clones": 247,
-        "unique_cloners_daily_sum": 109,
-        "unique_visitors_daily_sum": 8,
-        "views": 8
+        "clones": 246,
+        "unique_cloners_daily_sum": 108,
+        "unique_visitors_daily_sum": 7,
+        "views": 7
       },
       "repository_snapshot": {
         "forks": 0,
@@ -1443,8 +1443,8 @@
         "views": 0
       },
       "last_7_days": {
-        "clones": 1,
-        "unique_cloners_daily_sum": 1,
+        "clones": 0,
+        "unique_cloners_daily_sum": 0,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1481,18 +1481,18 @@
       "views": 95
     },
     "AcTePuKc/uelockit": {
-      "clones": 133,
+      "clones": 137,
       "last_30_days": {
-        "clones": 63,
-        "unique_cloners_daily_sum": 57,
-        "unique_visitors_daily_sum": 64,
-        "views": 109
+        "clones": 67,
+        "unique_cloners_daily_sum": 61,
+        "unique_visitors_daily_sum": 67,
+        "views": 111
       },
       "last_7_days": {
-        "clones": 5,
-        "unique_cloners_daily_sum": 5,
-        "unique_visitors_daily_sum": 9,
-        "views": 29
+        "clones": 8,
+        "unique_cloners_daily_sum": 8,
+        "unique_visitors_daily_sum": 12,
+        "views": 21
       },
       "repository_snapshot": {
         "forks": 0,
@@ -1501,19 +1501,19 @@
         "watchers": 0
       },
       "tracking_since": "2026-08-18",
-      "views": 574
+      "views": 581
     },
     "AcTePuKc/urlc-feasibility-research": {
-      "clones": 77,
+      "clones": 79,
       "last_30_days": {
-        "clones": 6,
-        "unique_cloners_daily_sum": 6,
+        "clones": 8,
+        "unique_cloners_daily_sum": 8,
         "unique_visitors_daily_sum": 1,
         "views": 1
       },
       "last_7_days": {
-        "clones": 1,
-        "unique_cloners_daily_sum": 1,
+        "clones": 3,
+        "unique_cloners_daily_sum": 3,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1527,16 +1527,16 @@
       "views": 18
     },
     "AcTePuKc/uv-app-starter-pack": {
-      "clones": 63,
+      "clones": 64,
       "last_30_days": {
-        "clones": 15,
-        "unique_cloners_daily_sum": 14,
+        "clones": 16,
+        "unique_cloners_daily_sum": 15,
         "unique_visitors_daily_sum": 1,
         "views": 1
       },
       "last_7_days": {
-        "clones": 6,
-        "unique_cloners_daily_sum": 5,
+        "clones": 4,
+        "unique_cloners_daily_sum": 4,
         "unique_visitors_daily_sum": 0,
         "views": 0
       },
@@ -1573,18 +1573,18 @@
       "views": 0
     },
     "AcTePuKc/word-splitter": {
-      "clones": 38,
+      "clones": 40,
       "last_30_days": {
-        "clones": 5,
-        "unique_cloners_daily_sum": 5,
-        "unique_visitors_daily_sum": 5,
-        "views": 5
+        "clones": 7,
+        "unique_cloners_daily_sum": 7,
+        "unique_visitors_daily_sum": 6,
+        "views": 6
       },
       "last_7_days": {
-        "clones": 1,
-        "unique_cloners_daily_sum": 1,
-        "unique_visitors_daily_sum": 1,
-        "views": 1
+        "clones": 2,
+        "unique_cloners_daily_sum": 2,
+        "unique_visitors_daily_sum": 2,
+        "views": 2
       },
       "repository_snapshot": {
         "forks": 0,
@@ -1593,16 +1593,16 @@
         "watchers": 1
       },
       "tracking_since": "2026-08-04",
-      "views": 17
+      "views": 19
     }
   },
   "repository_count": 69,
   "totals": {
-    "clones": 11545,
+    "clones": 11633,
     "forks": 10,
     "stars": 156,
-    "views": 11116,
+    "views": 11218,
     "watchers": 17
   },
-  "updated_at": "2026-12-22T11:44:26Z"
+  "updated_at": "2026-12-23T11:36:32Z"
 }

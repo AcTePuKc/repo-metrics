@@ -3731,6 +3731,38 @@
         "referrer": "search.brave.com",
         "uniques": 1
       }
+    ],
+    "2026-12-23": [
+      {
+        "count": 22,
+        "referrer": "Google",
+        "uniques": 16
+      },
+      {
+        "count": 22,
+        "referrer": "chatgpt.com",
+        "uniques": 16
+      },
+      {
+        "count": 2,
+        "referrer": "github.com",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "referrer": "ecosia.org",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "Bing",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "search.brave.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Chatterbox-TTS-UI"

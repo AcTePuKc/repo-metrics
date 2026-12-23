@@ -7,6 +7,14 @@
         "title": "Overview",
         "uniques": 1
       }
+    ],
+    "2026-12-23": [
+      {
+        "count": 2,
+        "path": "/AcTePuKc/local-translation-starter",
+        "title": "Overview",
+        "uniques": 2
+      }
     ]
   },
   "repository": "AcTePuKc/local-translation-starter"
