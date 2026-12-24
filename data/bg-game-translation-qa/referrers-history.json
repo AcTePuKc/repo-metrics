@@ -858,6 +858,18 @@
         "referrer": "github.com",
         "uniques": 2
       }
+    ],
+    "2026-12-24": [
+      {
+        "count": 11,
+        "referrer": "Google",
+        "uniques": 8
+      },
+      {
+        "count": 2,
+        "referrer": "github.com",
+        "uniques": 2
+      }
     ]
   },
   "repository": "AcTePuKc/bg-game-translation-qa"

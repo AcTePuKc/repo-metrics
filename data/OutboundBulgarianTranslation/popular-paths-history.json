@@ -566,6 +566,14 @@
         "title": "Overview",
         "uniques": 1
       }
+    ],
+    "2026-12-24": [
+      {
+        "count": 2,
+        "path": "/AcTePuKc/OutboundBulgarianTranslation",
+        "title": "Overview",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/OutboundBulgarianTranslation"

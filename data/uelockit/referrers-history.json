@@ -2658,6 +2658,28 @@
         "referrer": "actepukc.github.io",
         "uniques": 1
       }
+    ],
+    "2026-12-24": [
+      {
+        "count": 11,
+        "referrer": "Google",
+        "uniques": 9
+      },
+      {
+        "count": 11,
+        "referrer": "chatgpt.com",
+        "uniques": 7
+      },
+      {
+        "count": 6,
+        "referrer": "github.com",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "referrer": "actepukc.github.io",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/uelockit"
