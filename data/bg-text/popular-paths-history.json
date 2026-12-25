@@ -5595,6 +5595,68 @@
         "title": "/blob/main/skills/bg-text/references/sources.md",
         "uniques": 1
       }
+    ],
+    "2026-12-25": [
+      {
+        "count": 14,
+        "path": "/AcTePuKc/bg-text",
+        "title": "Overview",
+        "uniques": 8
+      },
+      {
+        "count": 3,
+        "path": "/AcTePuKc/bg-text/tree/main",
+        "title": "/tree/main",
+        "uniques": 1
+      },
+      {
+        "count": 3,
+        "path": "/AcTePuKc/bg-text/tree/main/.agents/skills/bg-text",
+        "title": "/tree/main/.agents/skills/bg-text",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-text/blob/main/.agents/skills/bg-text/SKILL.md",
+        "title": "/blob/main/.agents/skills/bg-text/SKILL.md",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-text/blob/main/SKILL.md",
+        "title": "/blob/main/SKILL.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/.agents/README.md",
+        "title": "/blob/main/.agents/README.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/README.bg.md",
+        "title": "/blob/main/README.bg.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/references/editorial-grammar.md",
+        "title": "/blob/main/skills/bg-text/references/editorial-grammar.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/references/editorial-punctuation.md",
+        "title": "/blob/main/skills/bg-text/references/editorial-punctuation.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/references/sources.md",
+        "title": "/blob/main/skills/bg-text/references/sources.md",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/bg-text"

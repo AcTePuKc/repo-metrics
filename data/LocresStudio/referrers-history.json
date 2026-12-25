@@ -4925,6 +4925,43 @@
         "referrer": "yandex.by",
         "uniques": 1
       }
+    ],
+    "2026-12-25": [
+      {
+        "count": 47,
+        "referrer": "Google",
+        "uniques": 43
+      },
+      {
+        "count": 11,
+        "referrer": "chatgpt.com",
+        "uniques": 11
+      },
+      {
+        "count": 3,
+        "referrer": "Bing",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "DuckDuckGo",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "Yahoo",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "yandex.by",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/LocresStudio"

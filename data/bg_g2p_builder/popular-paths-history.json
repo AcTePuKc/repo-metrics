@@ -1935,6 +1935,26 @@
         "title": "/blob/main/step2_build_lexicon.py",
         "uniques": 1
       }
+    ],
+    "2026-12-25": [
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg_g2p_builder",
+        "title": "Overview",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg_g2p_builder/blob/main/DATA_LICENSE.md",
+        "title": "/blob/main/DATA_LICENSE.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg_g2p_builder/blob/main/step2_build_lexicon.py",
+        "title": "/blob/main/step2_build_lexicon.py",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/bg_g2p_builder"

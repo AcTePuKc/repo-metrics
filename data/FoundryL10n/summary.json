@@ -1,17 +1,17 @@
 {
-  "clones": 393,
-  "days_tracked": 128,
+  "clones": 399,
+  "days_tracked": 130,
   "last_30_days": {
-    "clones": 94,
-    "unique_cloners_daily_sum": 47,
-    "unique_visitors_daily_sum": 5,
-    "views": 8
+    "clones": 83,
+    "unique_cloners_daily_sum": 44,
+    "unique_visitors_daily_sum": 6,
+    "views": 9
   },
   "last_7_days": {
-    "clones": 43,
-    "unique_cloners_daily_sum": 12,
-    "unique_visitors_daily_sum": 1,
-    "views": 1
+    "clones": 47,
+    "unique_cloners_daily_sum": 15,
+    "unique_visitors_daily_sum": 2,
+    "views": 2
   },
   "repository": "AcTePuKc/FoundryL10n",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-08-17",
-  "unique_cloners_daily_sum": 207,
-  "unique_visitors_daily_sum": 46,
-  "updated_at": "2026-12-24T11:39:46Z",
-  "views": 58
+  "unique_cloners_daily_sum": 211,
+  "unique_visitors_daily_sum": 47,
+  "updated_at": "2026-12-25T11:37:37Z",
+  "views": 59
 }
