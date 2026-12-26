@@ -1,17 +1,17 @@
 {
-  "clones": 244,
-  "days_tracked": 127,
+  "clones": 245,
+  "days_tracked": 130,
   "last_30_days": {
-    "clones": 18,
-    "unique_cloners_daily_sum": 16,
-    "unique_visitors_daily_sum": 19,
-    "views": 40
+    "clones": 16,
+    "unique_cloners_daily_sum": 15,
+    "unique_visitors_daily_sum": 22,
+    "views": 45
   },
   "last_7_days": {
-    "clones": 4,
-    "unique_cloners_daily_sum": 4,
-    "unique_visitors_daily_sum": 8,
-    "views": 26
+    "clones": 3,
+    "unique_cloners_daily_sum": 3,
+    "unique_visitors_daily_sum": 9,
+    "views": 22
   },
   "repository": "AcTePuKc/MrPrepper-Mods",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-08-18",
-  "unique_cloners_daily_sum": 152,
-  "unique_visitors_daily_sum": 84,
-  "updated_at": "2026-12-25T11:37:37Z",
-  "views": 160
+  "unique_cloners_daily_sum": 153,
+  "unique_visitors_daily_sum": 87,
+  "updated_at": "2026-12-26T11:04:03Z",
+  "views": 165
 }

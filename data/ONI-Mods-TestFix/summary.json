@@ -1,17 +1,17 @@
 {
   "clones": 301,
-  "days_tracked": 135,
+  "days_tracked": 137,
   "last_30_days": {
-    "clones": 33,
-    "unique_cloners_daily_sum": 20,
-    "unique_visitors_daily_sum": 7,
+    "clones": 30,
+    "unique_cloners_daily_sum": 17,
+    "unique_visitors_daily_sum": 6,
     "views": 8
   },
   "last_7_days": {
     "clones": 5,
     "unique_cloners_daily_sum": 3,
     "unique_visitors_daily_sum": 1,
-    "views": 1
+    "views": 2
   },
   "repository": "AcTePuKc/ONI-Mods-TestFix",
   "repository_snapshot": {
@@ -22,7 +22,7 @@
   },
   "tracking_since": "2026-08-11",
   "unique_cloners_daily_sum": 70,
-  "unique_visitors_daily_sum": 27,
-  "updated_at": "2026-12-25T11:37:37Z",
-  "views": 29
+  "unique_visitors_daily_sum": 28,
+  "updated_at": "2026-12-26T11:04:03Z",
+  "views": 31
 }

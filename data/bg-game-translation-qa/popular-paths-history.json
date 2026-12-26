@@ -1190,6 +1190,68 @@
         "title": "/blob/main/.claude/skills/bg-game-translation-qa/SKILL.md",
         "uniques": 1
       }
+    ],
+    "2026-12-26": [
+      {
+        "count": 10,
+        "path": "/AcTePuKc/bg-game-translation-qa",
+        "title": "Overview",
+        "uniques": 7
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-game-translation-qa/releases",
+        "title": "/releases",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-game-translation-qa/blob/main/.agents/skills/bg-game-translation-qa/SKILL.md",
+        "title": "/blob/main/.agents/skills/bg-game-translation-qa/SKILL.md",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-game-translation-qa/blob/main/.cursor/skills/bg-game-translation-qa/SKILL.md",
+        "title": "/blob/main/.cursor/skills/bg-game-translation-qa/SKILL.md",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-game-translation-qa/blob/main/.gitignore",
+        "title": "/blob/main/.gitignore",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-game-translation-qa/blob/main/references/bg-text.md",
+        "title": "/blob/main/references/bg-text.md",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-game-translation-qa/blob/main/references/placeholders.md",
+        "title": "/blob/main/references/placeholders.md",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-game-translation-qa/blob/main/references/qa-checklist.md",
+        "title": "/blob/main/references/qa-checklist.md",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-game-translation-qa/edit/main/README.md",
+        "title": "/edit/main/README.md",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-game-translation-qa/tree/main/.gemini/skills/bg-game-translation-qa",
+        "title": "/tree/main/.gemini/skills/bg-game-translation-qa",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/bg-game-translation-qa"

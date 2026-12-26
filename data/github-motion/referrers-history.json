@@ -867,6 +867,18 @@
         "referrer": "chatgpt.com",
         "uniques": 2
       }
+    ],
+    "2026-12-26": [
+      {
+        "count": 3,
+        "referrer": "Bing",
+        "uniques": 3
+      },
+      {
+        "count": 3,
+        "referrer": "chatgpt.com",
+        "uniques": 2
+      }
     ]
   },
   "repository": "AcTePuKc/github-motion"

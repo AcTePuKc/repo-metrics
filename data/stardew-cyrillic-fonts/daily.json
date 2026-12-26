@@ -761,6 +761,24 @@
       "unique_cloners": 2,
       "unique_visitors": 0,
       "views": 0
+    },
+    "2026-12-23": {
+      "clones": 2,
+      "unique_cloners": 1,
+      "unique_visitors": 0,
+      "views": 0
+    },
+    "2026-12-24": {
+      "clones": 3,
+      "unique_cloners": 3,
+      "unique_visitors": 0,
+      "views": 0
+    },
+    "2026-12-25": {
+      "clones": 4,
+      "unique_cloners": 2,
+      "unique_visitors": 0,
+      "views": 0
     }
   },
   "repository": "AcTePuKc/stardew-cyrillic-fonts"

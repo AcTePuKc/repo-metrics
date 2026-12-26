@@ -17,6 +17,20 @@
         "title": "/releases",
         "uniques": 1
       }
+    ],
+    "2026-12-26": [
+      {
+        "count": 2,
+        "path": "/AcTePuKc/Dispatch-Bulgarian-Localization",
+        "title": "Overview",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/Dispatch-Bulgarian-Localization/releases",
+        "title": "/releases",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Dispatch-Bulgarian-Localization"
