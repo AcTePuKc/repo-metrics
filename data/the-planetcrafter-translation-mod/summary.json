@@ -1,17 +1,17 @@
 {
   "clones": 364,
-  "days_tracked": 130,
+  "days_tracked": 131,
   "last_30_days": {
-    "clones": 260,
-    "unique_cloners_daily_sum": 120,
+    "clones": 259,
+    "unique_cloners_daily_sum": 119,
     "unique_visitors_daily_sum": 25,
     "views": 26
   },
   "last_7_days": {
-    "clones": 13,
-    "unique_cloners_daily_sum": 9,
-    "unique_visitors_daily_sum": 9,
-    "views": 10
+    "clones": 5,
+    "unique_cloners_daily_sum": 4,
+    "unique_visitors_daily_sum": 6,
+    "views": 7
   },
   "repository": "AcTePuKc/the-planetcrafter-translation-mod",
   "repository_snapshot": {
@@ -23,6 +23,6 @@
   "tracking_since": "2026-08-18",
   "unique_cloners_daily_sum": 208,
   "unique_visitors_daily_sum": 80,
-  "updated_at": "2026-12-26T11:04:03Z",
+  "updated_at": "2026-12-27T11:14:33Z",
   "views": 95
 }

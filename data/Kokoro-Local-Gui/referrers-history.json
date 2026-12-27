@@ -4814,6 +4814,48 @@
         "referrer": "Baidu",
         "uniques": 1
       }
+    ],
+    "2026-12-27": [
+      {
+        "count": 169,
+        "referrer": "Google",
+        "uniques": 129
+      },
+      {
+        "count": 6,
+        "referrer": "chatgpt.com",
+        "uniques": 5
+      },
+      {
+        "count": 5,
+        "referrer": "Bing",
+        "uniques": 4
+      },
+      {
+        "count": 4,
+        "referrer": "search.brave.com",
+        "uniques": 3
+      },
+      {
+        "count": 3,
+        "referrer": "github.com",
+        "uniques": 3
+      },
+      {
+        "count": 1,
+        "referrer": "Baidu",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "DuckDuckGo",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "perplexity.ai",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Kokoro-Local-Gui"

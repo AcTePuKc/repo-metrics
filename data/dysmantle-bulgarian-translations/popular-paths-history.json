@@ -1060,6 +1060,14 @@
         "title": "Overview",
         "uniques": 2
       }
+    ],
+    "2026-12-27": [
+      {
+        "count": 1,
+        "path": "/AcTePuKc/dysmantle-bulgarian-translations",
+        "title": "Overview",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/dysmantle-bulgarian-translations"

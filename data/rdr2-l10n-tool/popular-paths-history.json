@@ -121,6 +121,20 @@
         "title": "Overview",
         "uniques": 1
       }
+    ],
+    "2026-12-27": [
+      {
+        "count": 1,
+        "path": "/AcTePuKc/rdr2-l10n-tool",
+        "title": "Overview",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/232f51be575d4d50a07bff79c8bb9d7c~tplv-a9rns2rl98-image.image",
+        "title": "supertask/232f51be575d4d50a07bff79c8bb9d7c~tplv-a9rns2rl98-image.image",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/rdr2-l10n-tool"
