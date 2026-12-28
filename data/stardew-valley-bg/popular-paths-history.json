@@ -1763,6 +1763,20 @@
         "title": "/releases",
         "uniques": 1
       }
+    ],
+    "2026-12-28": [
+      {
+        "count": 6,
+        "path": "/AcTePuKc/stardew-valley-bg",
+        "title": "Overview",
+        "uniques": 3
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/stardew-valley-bg/releases",
+        "title": "/releases",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/stardew-valley-bg"

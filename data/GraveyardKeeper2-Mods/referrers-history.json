@@ -980,6 +980,18 @@
         "referrer": "Google",
         "uniques": 42
       }
+    ],
+    "2026-12-28": [
+      {
+        "count": 35,
+        "referrer": "Google",
+        "uniques": 31
+      },
+      {
+        "count": 1,
+        "referrer": "adventurersbg.info",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/GraveyardKeeper2-Mods"
