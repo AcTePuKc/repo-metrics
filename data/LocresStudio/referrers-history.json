@@ -5063,6 +5063,28 @@
         "referrer": "yandex.by",
         "uniques": 1
       }
+    ],
+    "2026-12-29": [
+      {
+        "count": 49,
+        "referrer": "Google",
+        "uniques": 44
+      },
+      {
+        "count": 7,
+        "referrer": "chatgpt.com",
+        "uniques": 7
+      },
+      {
+        "count": 2,
+        "referrer": "github.com",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "referrer": "yandex.by",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/LocresStudio"
