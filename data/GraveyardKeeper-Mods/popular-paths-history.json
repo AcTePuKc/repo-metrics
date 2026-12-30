@@ -21,6 +21,26 @@
         "title": "/releases/tag/v0.1.0",
         "uniques": 1
       }
+    ],
+    "2026-12-30": [
+      {
+        "count": 6,
+        "path": "/AcTePuKc/GraveyardKeeper-Mods",
+        "title": "Overview",
+        "uniques": 6
+      },
+      {
+        "count": 5,
+        "path": "/AcTePuKc/GraveyardKeeper-Mods/blob/main/mods/README.md",
+        "title": "/blob/main/mods/README.md",
+        "uniques": 5
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/GraveyardKeeper-Mods/releases/tag/v0.1.0",
+        "title": "/releases/tag/v0.1.0",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/GraveyardKeeper-Mods"
