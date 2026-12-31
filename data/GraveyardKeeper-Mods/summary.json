@@ -1,17 +1,17 @@
 {
-  "clones": 111,
-  "days_tracked": 15,
+  "clones": 130,
+  "days_tracked": 17,
   "last_30_days": {
-    "clones": 111,
-    "unique_cloners_daily_sum": 59,
-    "unique_visitors_daily_sum": 11,
-    "views": 12
+    "clones": 130,
+    "unique_cloners_daily_sum": 69,
+    "unique_visitors_daily_sum": 12,
+    "views": 13
   },
   "last_7_days": {
-    "clones": 111,
-    "unique_cloners_daily_sum": 59,
-    "unique_visitors_daily_sum": 11,
-    "views": 12
+    "clones": 130,
+    "unique_cloners_daily_sum": 69,
+    "unique_visitors_daily_sum": 12,
+    "views": 13
   },
   "repository": "AcTePuKc/GraveyardKeeper-Mods",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-12-14",
-  "unique_cloners_daily_sum": 59,
-  "unique_visitors_daily_sum": 11,
-  "updated_at": "2026-12-30T11:58:22Z",
-  "views": 12
+  "unique_cloners_daily_sum": 69,
+  "unique_visitors_daily_sum": 12,
+  "updated_at": "2026-12-31T12:27:14Z",
+  "views": 13
 }

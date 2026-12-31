@@ -7335,6 +7335,56 @@
         "title": "/commit/46541bcb9b1c45d5fbd10e9bbf4f347303fdf824",
         "uniques": 1
       }
+    ],
+    "2026-12-31": [
+      {
+        "count": 60,
+        "path": "/AcTePuKc/LocresStudio",
+        "title": "Overview",
+        "uniques": 53
+      },
+      {
+        "count": 41,
+        "path": "/AcTePuKc/LocresStudio/releases",
+        "title": "/releases",
+        "uniques": 33
+      },
+      {
+        "count": 28,
+        "path": "/AcTePuKc/LocresStudio/releases/tag/v1.1.0",
+        "title": "/releases/tag/v1.1.0",
+        "uniques": 22
+      },
+      {
+        "count": 5,
+        "path": "/AcTePuKc/LocresStudio/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "uniques": 5
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/LocresStudio/actions",
+        "title": "/actions",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/LocresStudio/blob/main/LICENSE",
+        "title": "/blob/main/LICENSE",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/LocresStudio/blob/main/wiki/assets/img/LocresStudio.png",
+        "title": "/blob/main/wiki/assets/img/LocresStudio.png",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/LocresStudio/commit/46541bcb9b1c45d5fbd10e9bbf4f347303fdf824",
+        "title": "/commit/46541bcb9b1c45d5fbd10e9bbf4f347303fdf824",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/LocresStudio"

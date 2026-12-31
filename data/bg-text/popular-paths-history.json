@@ -5967,6 +5967,56 @@
         "title": "/blob/main/README.bg.md",
         "uniques": 1
       }
+    ],
+    "2026-12-31": [
+      {
+        "count": 19,
+        "path": "/AcTePuKc/bg-text",
+        "title": "Overview",
+        "uniques": 9
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-text/fork",
+        "title": "/fork",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/references/business-writing.md",
+        "title": "/blob/main/skills/bg-text/references/business-writing.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/SKILL.md",
+        "title": "/blob/main/SKILL.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/references/clear-writing.md",
+        "title": "/blob/main/skills/bg-text/references/clear-writing.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/blob/main/skills/bg-text/references/editorial-grammar.md",
+        "title": "/blob/main/skills/bg-text/references/editorial-grammar.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/releases",
+        "title": "/releases",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/bg-text/tree/main/skills/bg-text/references",
+        "title": "/tree/main/skills/bg-text/references",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/bg-text"

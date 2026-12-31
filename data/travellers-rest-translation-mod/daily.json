@@ -731,6 +731,18 @@
       "unique_cloners": 0,
       "unique_visitors": 1,
       "views": 2
+    },
+    "2026-12-29": {
+      "clones": 0,
+      "unique_cloners": 0,
+      "unique_visitors": 1,
+      "views": 1
+    },
+    "2026-12-30": {
+      "clones": 4,
+      "unique_cloners": 3,
+      "unique_visitors": 1,
+      "views": 1
     }
   },
   "repository": "AcTePuKc/travellers-rest-translation-mod"
