@@ -3153,6 +3153,68 @@
         "title": "/tree/main/Bulgarian_language/src/DiveOrDieTranslationMod/translations",
         "uniques": 1
       }
+    ],
+    "2027-01-01": [
+      {
+        "count": 8,
+        "path": "/AcTePuKc/DiveOrDie-Mods/blob/main/Bulgarian_language/src/DiveOrDieTranslationMod/translations/labels.txt",
+        "title": "/blob/main/Bulgarian_language/src/DiveOrDieTranslationMod/translations/labels.txt",
+        "uniques": 6
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/DiveOrDie-Mods",
+        "title": "Overview",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/DiveOrDie-Mods/blob/skip-intro-v0.1.0/Skip_intro",
+        "title": "/blob/skip-intro-v0.1.0/Skip_intro",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/DiveOrDie-Mods/releases",
+        "title": "/releases",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/DiveOrDie-Mods/tree/main/Bulgarian_language",
+        "title": "/tree/main/Bulgarian_language",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/DiveOrDie-Mods/tree/main/Bulgarian_language/artifacts",
+        "title": "/tree/main/Bulgarian_language/artifacts",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/DiveOrDie-Mods/tree/main/Bulgarian_language/config",
+        "title": "/tree/main/Bulgarian_language/config",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/DiveOrDie-Mods/tree/main/Bulgarian_language/src",
+        "title": "/tree/main/Bulgarian_language/src",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/DiveOrDie-Mods/tree/main/Bulgarian_language/src/DiveOrDieTranslationMod",
+        "title": "/tree/main/Bulgarian_language/src/DiveOrDieTranslationMod",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/DiveOrDie-Mods/tree/main/Bulgarian_language/src/DiveOrDieTranslationMod/translations",
+        "title": "/tree/main/Bulgarian_language/src/DiveOrDieTranslationMod/translations",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/DiveOrDie-Mods"

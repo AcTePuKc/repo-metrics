@@ -2414,6 +2414,33 @@
         "referrer": "ecosia.org",
         "uniques": 1
       }
+    ],
+    "2027-01-01": [
+      {
+        "count": 13,
+        "referrer": "Google",
+        "uniques": 12
+      },
+      {
+        "count": 3,
+        "referrer": "DuckDuckGo",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "referrer": "Bing",
+        "uniques": 2
+      },
+      {
+        "count": 1,
+        "referrer": "ecosia.org",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Universal-TTS-Guide"

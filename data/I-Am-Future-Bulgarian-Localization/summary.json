@@ -1,0 +1,28 @@
+{
+  "clones": 33,
+  "days_tracked": 14,
+  "last_30_days": {
+    "clones": 33,
+    "unique_cloners_daily_sum": 20,
+    "unique_visitors_daily_sum": 0,
+    "views": 0
+  },
+  "last_7_days": {
+    "clones": 33,
+    "unique_cloners_daily_sum": 20,
+    "unique_visitors_daily_sum": 0,
+    "views": 0
+  },
+  "repository": "AcTePuKc/I-Am-Future-Bulgarian-Localization",
+  "repository_snapshot": {
+    "forks": 0,
+    "open_issues": 0,
+    "stars": 0,
+    "watchers": 0
+  },
+  "tracking_since": "2026-12-18",
+  "unique_cloners_daily_sum": 20,
+  "unique_visitors_daily_sum": 0,
+  "updated_at": "2027-01-01T12:55:33Z",
+  "views": 0
+}

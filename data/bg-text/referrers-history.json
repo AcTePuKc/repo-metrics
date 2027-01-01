@@ -1254,6 +1254,18 @@
         "referrer": "github.com",
         "uniques": 1
       }
+    ],
+    "2027-01-01": [
+      {
+        "count": 5,
+        "referrer": "Google",
+        "uniques": 3
+      },
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/bg-text"

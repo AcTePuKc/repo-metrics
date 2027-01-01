@@ -1,17 +1,17 @@
 {
-  "clones": 195,
-  "days_tracked": 14,
+  "clones": 254,
+  "days_tracked": 15,
   "last_30_days": {
-    "clones": 195,
-    "unique_cloners_daily_sum": 65,
-    "unique_visitors_daily_sum": 4,
-    "views": 5
+    "clones": 254,
+    "unique_cloners_daily_sum": 95,
+    "unique_visitors_daily_sum": 8,
+    "views": 9
   },
   "last_7_days": {
-    "clones": 195,
-    "unique_cloners_daily_sum": 65,
-    "unique_visitors_daily_sum": 4,
-    "views": 5
+    "clones": 254,
+    "unique_cloners_daily_sum": 95,
+    "unique_visitors_daily_sum": 8,
+    "views": 9
   },
   "repository": "AcTePuKc/DQB2-Mod-Manager",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-12-17",
-  "unique_cloners_daily_sum": 65,
-  "unique_visitors_daily_sum": 4,
-  "updated_at": "2026-12-31T12:27:14Z",
-  "views": 5
+  "unique_cloners_daily_sum": 95,
+  "unique_visitors_daily_sum": 8,
+  "updated_at": "2027-01-01T12:55:33Z",
+  "views": 9
 }

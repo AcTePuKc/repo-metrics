@@ -1122,6 +1122,13 @@
         "referrer": "chatgpt.com",
         "uniques": 1
       }
+    ],
+    "2027-01-01": [
+      {
+        "count": 2,
+        "referrer": "Google",
+        "uniques": 2
+      }
     ]
   },
   "repository": "AcTePuKc/davethediver-bulgarian-mod"

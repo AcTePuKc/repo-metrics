@@ -401,6 +401,13 @@
         "referrer": "github.com",
         "uniques": 2
       }
+    ],
+    "2027-01-01": [
+      {
+        "count": 2,
+        "referrer": "github.com",
+        "uniques": 2
+      }
     ]
   },
   "repository": "AcTePuKc/HatMP"

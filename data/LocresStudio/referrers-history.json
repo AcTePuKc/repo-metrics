@@ -5119,6 +5119,23 @@
         "referrer": "github.com",
         "uniques": 2
       }
+    ],
+    "2027-01-01": [
+      {
+        "count": 55,
+        "referrer": "Google",
+        "uniques": 49
+      },
+      {
+        "count": 5,
+        "referrer": "chatgpt.com",
+        "uniques": 5
+      },
+      {
+        "count": 2,
+        "referrer": "github.com",
+        "uniques": 2
+      }
     ]
   },
   "repository": "AcTePuKc/LocresStudio"

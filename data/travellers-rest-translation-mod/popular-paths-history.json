@@ -2990,6 +2990,32 @@
         "title": "/releases/tag/v0.1.4",
         "uniques": 1
       }
+    ],
+    "2027-01-01": [
+      {
+        "count": 9,
+        "path": "/AcTePuKc/travellers-rest-translation-mod/releases",
+        "title": "/releases",
+        "uniques": 8
+      },
+      {
+        "count": 6,
+        "path": "/AcTePuKc/travellers-rest-translation-mod",
+        "title": "Overview",
+        "uniques": 4
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/travellers-rest-translation-mod/compare/v0.1.0...v0.1.1",
+        "title": "/compare/v0.1.0...v0.1.1",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/travellers-rest-translation-mod/releases/tag/v0.1.4",
+        "title": "/releases/tag/v0.1.4",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/travellers-rest-translation-mod"

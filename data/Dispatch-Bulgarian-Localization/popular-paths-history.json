@@ -101,6 +101,20 @@
         "title": "/releases",
         "uniques": 1
       }
+    ],
+    "2027-01-01": [
+      {
+        "count": 3,
+        "path": "/AcTePuKc/Dispatch-Bulgarian-Localization",
+        "title": "Overview",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/Dispatch-Bulgarian-Localization/releases",
+        "title": "/releases",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Dispatch-Bulgarian-Localization"
