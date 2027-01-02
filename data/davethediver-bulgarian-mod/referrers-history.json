@@ -1129,6 +1129,13 @@
         "referrer": "Google",
         "uniques": 2
       }
+    ],
+    "2027-01-02": [
+      {
+        "count": 1,
+        "referrer": "Google",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/davethediver-bulgarian-mod"

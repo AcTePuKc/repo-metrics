@@ -1253,6 +1253,18 @@
         "referrer": "nexusmods.com",
         "uniques": 1
       }
+    ],
+    "2027-01-02": [
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "referrer": "nexusmods.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/Mods-of-Mistria-Installer"

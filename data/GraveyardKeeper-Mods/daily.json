@@ -101,6 +101,18 @@
       "unique_cloners": 3,
       "unique_visitors": 0,
       "views": 0
+    },
+    "2026-12-31": {
+      "clones": 4,
+      "unique_cloners": 3,
+      "unique_visitors": 0,
+      "views": 0
+    },
+    "2027-01-01": {
+      "clones": 0,
+      "unique_cloners": 0,
+      "unique_visitors": 0,
+      "views": 0
     }
   },
   "repository": "AcTePuKc/GraveyardKeeper-Mods"

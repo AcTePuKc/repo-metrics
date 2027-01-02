@@ -64,6 +64,68 @@
         "title": "/pull/2",
         "uniques": 1
       }
+    ],
+    "2027-01-02": [
+      {
+        "count": 5,
+        "path": "/AcTePuKc/DQB2-Mod-Manager/releases",
+        "title": "/releases",
+        "uniques": 5
+      },
+      {
+        "count": 3,
+        "path": "/AcTePuKc/DQB2-Mod-Manager",
+        "title": "Overview",
+        "uniques": 3
+      },
+      {
+        "count": 3,
+        "path": "/AcTePuKc/DQB2-Mod-Manager/releases/tag/v0.1.0-beta.6",
+        "title": "/releases/tag/v0.1.0-beta.6",
+        "uniques": 3
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/DQB2-Mod-Manager/releases/tag/v0.1.0-beta.2",
+        "title": "/releases/tag/v0.1.0-beta.2",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/DQB2-Mod-Manager/tree/main/docs",
+        "title": "/tree/main/docs",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/DQB2-Mod-Manager/blob/main/ENGINE_REFERENCE.md",
+        "title": "/blob/main/ENGINE_REFERENCE.md",
+        "uniques": 1
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/DQB2-Mod-Manager/tree/main/src",
+        "title": "/tree/main/src",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/DQB2-Mod-Manager/blob/main/README_DEVELOPERS.md",
+        "title": "/blob/main/README_DEVELOPERS.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/DQB2-Mod-Manager/blob/main/docs/BETA-INSTALL.md",
+        "title": "/blob/main/docs/BETA-INSTALL.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/DQB2-Mod-Manager/blob/main/docs/DQB2-API-ROADMAP.md",
+        "title": "/blob/main/docs/DQB2-API-ROADMAP.md",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/DQB2-Mod-Manager"

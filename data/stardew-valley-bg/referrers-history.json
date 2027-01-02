@@ -611,6 +611,13 @@
         "referrer": "Google",
         "uniques": 1
       }
+    ],
+    "2027-01-02": [
+      {
+        "count": 2,
+        "referrer": "Google",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/stardew-valley-bg"

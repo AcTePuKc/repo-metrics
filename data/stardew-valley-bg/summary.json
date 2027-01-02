@@ -1,17 +1,17 @@
 {
-  "clones": 272,
-  "days_tracked": 136,
+  "clones": 274,
+  "days_tracked": 137,
   "last_30_days": {
-    "clones": 23,
-    "unique_cloners_daily_sum": 20,
+    "clones": 25,
+    "unique_cloners_daily_sum": 22,
     "unique_visitors_daily_sum": 12,
     "views": 30
   },
   "last_7_days": {
     "clones": 7,
     "unique_cloners_daily_sum": 6,
-    "unique_visitors_daily_sum": 2,
-    "views": 2
+    "unique_visitors_daily_sum": 1,
+    "views": 1
   },
   "repository": "AcTePuKc/stardew-valley-bg",
   "repository_snapshot": {
@@ -21,8 +21,8 @@
     "watchers": 0
   },
   "tracking_since": "2026-08-18",
-  "unique_cloners_daily_sum": 161,
+  "unique_cloners_daily_sum": 163,
   "unique_visitors_daily_sum": 22,
-  "updated_at": "2027-01-01T12:55:33Z",
+  "updated_at": "2027-01-02T11:35:19Z",
   "views": 41
 }

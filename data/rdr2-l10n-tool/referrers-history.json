@@ -162,6 +162,13 @@
         "referrer": "github.com",
         "uniques": 1
       }
+    ],
+    "2027-01-02": [
+      {
+        "count": 1,
+        "referrer": "github.com",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/rdr2-l10n-tool"

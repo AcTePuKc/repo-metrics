@@ -577,6 +577,26 @@
         "title": "/tree/main/mod/AcT_BG",
         "uniques": 2
       }
+    ],
+    "2027-01-02": [
+      {
+        "count": 2,
+        "path": "/AcTePuKc/SAD_bulgarian_localization",
+        "title": "Overview",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/SAD_bulgarian_localization/blob/main/mod/AcT_BG/Game.csv",
+        "title": "/blob/main/mod/AcT_BG/Game.csv",
+        "uniques": 2
+      },
+      {
+        "count": 2,
+        "path": "/AcTePuKc/SAD_bulgarian_localization/tree/main/mod/AcT_BG",
+        "title": "/tree/main/mod/AcT_BG",
+        "uniques": 2
+      }
     ]
   },
   "repository": "AcTePuKc/SAD_bulgarian_localization"

@@ -3613,6 +3613,68 @@
         "title": "/releases/tag/v0.2.2",
         "uniques": 1
       }
+    ],
+    "2027-01-02": [
+      {
+        "count": 10,
+        "path": "/AcTePuKc/the-planetcrafter-translation-mod",
+        "title": "Overview",
+        "uniques": 10
+      },
+      {
+        "count": 7,
+        "path": "/AcTePuKc/the-planetcrafter-translation-mod/releases",
+        "title": "/releases",
+        "uniques": 5
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/the-planetcrafter-translation-mod/actions",
+        "title": "/actions",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/the-planetcrafter-translation-mod/blob/main/.gitignore",
+        "title": "/blob/main/.gitignore",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/the-planetcrafter-translation-mod/blob/main/LICENSE",
+        "title": "/blob/main/LICENSE",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/the-planetcrafter-translation-mod/blob/main/PlanetCrafterTranslationMod.sln",
+        "title": "/blob/main/PlanetCrafterTranslationMod.sln",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/the-planetcrafter-translation-mod/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/the-planetcrafter-translation-mod/blob/main/User.targets.example",
+        "title": "/blob/main/User.targets.example",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/the-planetcrafter-translation-mod/blob/main/docs/github-nexus-publishing.md",
+        "title": "/blob/main/docs/github-nexus-publishing.md",
+        "uniques": 1
+      },
+      {
+        "count": 1,
+        "path": "/AcTePuKc/the-planetcrafter-translation-mod/commit/0be538c51b528f68fb727d9a5cafa7c9dc467828",
+        "title": "/commit/0be538c51b528f68fb727d9a5cafa7c9dc467828",
+        "uniques": 1
+      }
     ]
   },
   "repository": "AcTePuKc/the-planetcrafter-translation-mod"
